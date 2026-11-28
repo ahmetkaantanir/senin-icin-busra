@@ -1,3 +1,6 @@
+import { WORLD } from './world.js';
+import { MOOD_LETTERS, FUTURE_LETTERS } from './letters.js';
+import { LOVE_REASONS } from './love-reasons.js';
 export const CONTENT = {
   project: { name: 'Senin İçin, Büşra', recipient: 'Büşra', sender: 'Ahmet', language: 'tr' },
   intro: { eyebrow: 'Sadece sana ait bir hikâye', title: 'Senin İçin, Büşra', titlePrefix: 'Senin İçin,', description: 'Bazı insanlar hayatımıza gelir, bazıları ise hayatımızın anlamı olur.', button: 'Hikâyemize başla', orbit: 'biraz yıldız tozu, çokça sen.', quiet: 'Acele etme. Bu dünyanın zamanı sana ait.', signature: 'Ahmet’ten, bütün sevgisiyle.' },
@@ -43,3 +46,19 @@ export const CONTENT = {
     surprise: 'Bu hikâyenin sonu yok. Çünkü seninle yazmak istediğim daha çok güzel sayfam var.', signature: 'Sevgiyle hazırlandı — Ahmet’ten Büşra’ya ♡'
   }
 };
+CONTENT.world = WORLD;
+CONTENT.moods = MOOD_LETTERS;
+CONTENT.future = FUTURE_LETTERS;
+CONTENT.reasons = LOVE_REASONS;
+CONTENT.project.sender = 'Ahmet Kaan';
+CONTENT.intro.signature = 'Ahmet Kaan’dan, bütün sevgisiyle.';
+CONTENT.intro.description = 'Ahmet Kaan’ın kalbinden sana uzanan bir hikâye…';
+CONTENT.letter.pages = WORLD.letterPages;
+CONTENT.letter.paragraphs = WORLD.letterPages.flatMap(page => page.paragraphs);
+CONTENT.letter.signature = 'Sana bütün kalbiyle, Ahmet Kaan';
+CONTENT.flowers = WORLD.flowers.map(([color,message],i) => ({id:`flower-${String(i+1).padStart(2,'0')}`,color,message}));
+CONTENT.stars.push(...['B','Ü','Ş','R','A'].map((title,i) => ({id:`star-${String(i+9).padStart(2,'0')}`,title,x:14+i*18,y:9,message:[ 'Bir ismin içinde açılan bütün baharlar: Büşra.', 'Ümitlerime yer açan güzel düşüncen.', 'Şefkatle birbirimize yaklaşabilme dileğim.', 'Renklerini kendi seçtiğin bir hayat hayalim.', 'Adını gökyüzüne bırakıyorum; bütün sevgimle.'][i]})));
+CONTENT.sky.surprise = 'Gökyüzüne senin ismini yazabilseydim, her gece dünyanın en güzel manzarasına bakıyor olurdum.';
+[[50,43],[27,27],[73,27],[12,47],[88,47],[28,70],[72,70],[50,91]].forEach(([x,y],i)=>Object.assign(CONTENT.stars[i],{x,y}));
+CONTENT.finale.paragraphs = WORLD.finale;
+CONTENT.finale.signature = 'Sevgiyle hazırlandı — Ahmet Kaan’dan Büşra’ya ♡';

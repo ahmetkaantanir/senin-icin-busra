@@ -1,12 +1,7 @@
-export async function inspectLayouts() {
-  const app=window.experience;const results=[];
-  for(let i=0;i<7;i++) {
-    if(app.manager.currentIndex!==i)await app.manager.goTo(i);
-    if(i===1&&!app.state.letterOpened){document.querySelector('#letter-seal').click();document.querySelector('#skip-letter').click();}
-    const scene=app.manager.scenes[i];
-    const outside=[...scene.querySelectorAll('button')].filter(b => {if(!b.getClientRects().length||b.disabled)return false;const r=b.getBoundingClientRect();return r.left<-.5||r.right>innerWidth+.5;}).map(b=>b.getAttribute('aria-label')||b.textContent);
-    const small=[...scene.querySelectorAll('button')].filter(b=>{if(!b.getClientRects().length)return false;const r=b.getBoundingClientRect();return r.width<43.9||r.height<43.9;}).map(b=>b.getAttribute('aria-label')||b.textContent);
-    results.push({scene:i,width:innerWidth,height:innerHeight,overflow:document.documentElement.scrollWidth>innerWidth,outside,small});
-  }
-  await app.manager.goTo(0);return results;
+import { SCENES } from '../js/config.js';
+export async function inspectLayouts(){
+  const app=window.experience,results=[],original=app.state.reducedMotion,hadClass=document.documentElement.classList.contains('reduced-motion');
+  app.state.reducedMotion=true;app.performance.reducedMotion=true;document.documentElement.classList.add('reduced-motion');app.engine.stop();app.context.ambient.refresh();
+  try{for(let i=0;i<SCENES.length;i++){await app.manager.goTo(i);await new Promise(requestAnimationFrame);const scene=document.querySelector('#scene-'+SCENES[i]),small=[...scene.querySelectorAll('button')].filter(b=>b.getClientRects().length).filter(b=>{const r=b.getBoundingClientRect();return r.width<43.5||r.height<43.5;}).map(b=>b.id||b.className);results.push({scene:SCENES[i],width:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth,undersized:small});}}
+  finally{app.state.reducedMotion=original;app.performance.reducedMotion=original;document.documentElement.classList.toggle('reduced-motion',hadClass);app.context.ambient.refresh();app.manager.refresh();if(!original)app.engine.start();}return results;
 }

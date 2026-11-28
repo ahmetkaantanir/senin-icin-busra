@@ -6,8 +6,8 @@ export function testState() {
   if(s.discover('flowers','unknown')||s.discoveredFlowers.size!==1)throw new Error('Geçersiz lale sayıldı');
   for(const f of CONTENT.flowers)s.discover('flowers',f.id);
   for(const star of CONTENT.stars){s.discover('stars',star.id);s.discover('stars',star.id);}
-  if(s.discoveredFlowers.size!==9||s.discoveredStars.size!==8)throw new Error('Keşif sayısı yanlış');
+  if(s.discoveredFlowers.size!==24||s.discoveredStars.size!==13)throw new Error('Keşif sayısı yanlış');
   s.soundEnabled=true;s.reducedMotion=true;s.reset();
   if(s.discoveredFlowers.size||s.discoveredStars.size||s.letterOpened||!s.soundEnabled||!s.reducedMotion)throw new Error('Sıfırlama tercihleri korumadı');
-  return 'Benzersiz keşif, geçersiz kimlik, 9/8 tamamlama, sıfırlama ve tercih koruma geçti.';
+  return 'Benzersiz keşif, geçersiz kimlik, 24/13 tamamlama, sıfırlama ve tercih koruma geçti.';
 }

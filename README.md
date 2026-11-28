@@ -1,51 +1,60 @@
-# Senin İçin, Büşra ♡
+# Senin İçin, Büşra ♡ — V2.0
 
-Ahmet’ten Büşra’ya; yedi sahneden oluşan sinematik, Türkçe bir dijital hikâye. HTML, CSS, modüler Vanilla JavaScript, SVG ve Canvas 2D kullanır. Backend, veritabanı, framework, ücretli servis, paket kurulumu ve derleme gerektirmez.
-
-**Canlı site:** https://ahmetkaan.me/senin-icin-busra/
-
-**Kaynak kodu:** https://github.com/ahmetkaantanir/senin-icin-busra
+Ahmet Kaan’dan Büşra’ya; sarı ve beyaz laleler, mektuplar ve yıldızlarla anlatılan 10 bölümlük Türkçe bir dijital masal. HTML5, CSS, modüler Vanilla JavaScript, SVG, Canvas 2D ve özgün Web Audio sesleri kullanır. Backend, framework, paket kurulumu veya derleme gerektirmez.
 
 ## Yerel önizleme
-
-Windows PowerShell:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File ./tools/serve.ps1
 ```
 
-Tarayıcıda `http://localhost:8000/` açın. VS Code içindeki **Preview romantic experience** görevi de aynı sunucuyu başlatır. Python kuruluysa `python -m http.server 8000` kullanılabilir. ES Modules nedeniyle dosyaya çift tıklayarak açmayın. Sunucuyu `Ctrl+C` ile durdurun.
+[Yerel deneyimi açın](http://localhost:8000/senin-icin-busra/). VS Code içindeki **Preview romantic experience** görevi de aynı sunucuyu başlatır. ES Modules nedeniyle dosyayı çift tıklayarak açmayın. Sunucuyu Ctrl+C ile durdurun.
 
-## Deneyim
+## 10 bölüm
 
-1. Yıldızlı karşılama ve hilal.
-2. Kalp mührüyle açılan, animasyonu atlanabilen aşk mektubu.
-3. Dokuz özgün mesajlı SVG lale; hareketli kelebekler, Canvas ateş böcekleri ve tamamlama sürprizi.
-4. Sekiz keşfedilebilir yıldız ve tamamlandığında kalp takımyıldızı.
-5. BÜŞRA akrostişi.
-6. Matematiksel parçacık kalp; dokununca dağılır ve birleşir.
-7. Tam final mektubu, gizli sürpriz ve bütün keşifleri sıfırlayan yeniden başlatma.
+1. Sinematik giriş.
+2. Altı sayfalık aşk mektubu; her sayfada yeniden yazım, tümünü okuma ve metin indirme.
+3. On sayfalık masal; her sayfada yeniden yazım ve yazıyı hemen gösterme.
+4. 24 lalenin bulunduğu ana bahçe.
+5. Altı kelebeğin taşıdığı mektuplar.
+6. Tekrar etmeden çekilen 100 sevgi notu.
+7. 13 yıldız ve kalp takımyıldızı.
+8. BÜŞRA akrostişi.
+9. Geleceğe yazılan altı mektup.
+10. Parçacık dönüşümleri, uzun final mektubu ve yeniden başlatma.
 
-İleri ve geri geçişler, klavye erişimi, tercihe bağlı özgün ambient ses, hareketi azaltma ve cihaz performansına uyarlama dahildir. Ses başlangıçta kapalıdır; sonraki ziyaretlerde de kullanıcı eylemi beklenir. Yalnızca ses ve hareket tercihleri yerelde saklanır.
+Kullanıcının son isteğiyle önceki 5, 6, 7, 9, 12 ve 15. bölümler akıştan ve menüden kaldırıldı. Keşifler geçişi kilitlemez. Ana mektup ve masalda ileri/geri çevrilen her sayfa yeniden yazılır; önceki yazım iptal edilir. Hareket azaltıldığında yazılar doğrudan görünür. Eski kayıtlar bölüm adlarıyla yeni sıraya taşınır.
 
-## Kişiselleştirme
+## İçerik ve kişiselleştirme
 
-Mektup, şiir, çiçek/yıldız mesajları ve final içeriği [js/data/content.js](./js/data/content.js) dosyasındadır. Renkler [css/variables.css](./css/variables.css) üzerinden yönetilir. İlişki tarihi, fotoğraflar ve gerçek özel anılar eklenmemiştir.
+Ana giriş noktası [content.js](./js/data/content.js); V2 ana mektup, masal, çiçekler ve sürprizler [world.js](./js/data/world.js), duygu/gelecek mektupları [letters.js](./js/data/letters.js), 100 not [love-reasons.js](./js/data/love-reasons.js) içindedir. Renkler [variables.css](./css/variables.css), V2 görsel düzeni [world.css](./css/world.css) üzerinden yönetilir.
+
+Gerçek ilişki tarihleri, özel fotoğraflar ve bilinmeyen anılar eklenmemiştir. Masal kurmacadır; gelecek metinleri dilek olarak yazılmıştır. Sistem fontları, kodla çizilen görseller ve özgün sentezlenmiş sesler kullanılır; eksik harici ses veya görsel dosyası yoktur.
+
+## Yerel kayıt ve erişilebilirlik
+
+Ses her açılışta kapalıdır ve yalnızca kullanıcı eylemiyle başlayabilir. Müzik kutusu sesi açar/kapatır. Hareket azaltma, klavye erişimi, görünür odak, güvenli alan boşlukları ve Canvas alternatifi bulunur. Arka plandaki sayfada animasyonlar ve ses duraklar.
+
+Ses/hareket tercihleri ve keşif kimlikleri yalnızca tarayıcının LocalStorage alanına kaydedilir. Son bölüm, yıldızlar, çiçekler, kelebekler ve çekilen notlar bir sonraki ziyarette korunur. **Kaldığın bölümden devam et** son bölümü açar. Depolama kapalıysa deneyim bellekle devam eder. Yeniden başlatma keşifleri sıfırlar; ses/hareket tercihlerini korur.
 
 ## GitHub Pages
 
-[Yayın kılavuzunu](./docs/DEPLOYMENT.md) izleyin. Depo adı `senin-icin-busra`; kaynak `main` dalının `/ (root)` klasörü olmalıdır. Tüm varlıklar göreli yollarla yüklenir. `.nojekyll` dahil edilmiştir.
+1. Proje dosyalarını `senin-icin-busra` deposuna yükleyin; kökteki `.nojekyll` dosyasını koruyun.
+2. GitHub → Settings → Pages → Deploy from a branch seçin.
+3. `main` dalı ve `/ (root)` klasörünü seçin.
+4. Site `https://USERNAME.github.io/senin-icin-busra/` altında çalışır; özel alan adı gerekmez.
 
-GitHub Pages giriş adresi: `https://ahmetkaantanir.github.io/senin-icin-busra/`. Hesabın mevcut kullanıcı sitesi alan adı nedeniyle GitHub bu adresi otomatik olarak `https://ahmetkaan.me/senin-icin-busra/` adresine yönlendirir. Projeye CNAME eklenmedi, yeni alan adı alınmadı ve kullanıcının diğer sitesi değiştirilmedi. Yayın ve HTTPS 28 Kasım 2026 tarihinde doğrulandı.
+Tüm üretim yolları görelidir; sunucu yönlendirmesi gerekmez. Ayrıntılar [yayın kılavuzunda](./docs/DEPLOYMENT.md). Mevcut depo: [ahmetkaantanir/senin-icin-busra](https://github.com/ahmetkaantanir/senin-icin-busra). Önceki sürümün yayın adresi [ahmetkaan.me/senin-icin-busra](https://ahmetkaan.me/senin-icin-busra/). **Bu V2 geliştirmesi otomatik yayımlanmamıştır.**
 
-## Testler ve sınırlar
+GitHub Pages herkese açık statik yayındır; `noindex` erişim kontrolü değildir. Analitik, takip, özel izin isteyen API ve kimlik bilgisi yoktur. Tam çevrimdışı çalışma garanti edilmez.
 
-[Test raporu](./tests/REPORT.md), [49 maddelik kabul listesi](./tests/acceptance-tests.md) ve [manuel kontrol listesi](./tests/manual-checklist.md) doğrulanan ve bekleyen kontrolleri belirtir. Tarayıcı konsolunda otomatik testleri yeniden çalıştırmak için:
+## Testler
+
+Yerel sayfanın geliştirici konsolunda:
 
 ```js
 await (await import('./tests/acceptance.js')).runAcceptance()
+await (await import('./tests/layout.js')).inspectLayouts()
 ```
 
-Canvas desteği yoksa statik SVG kalp gösterilir. LocalStorage ve ses hataları hikâyeyi engellemez. Sistem fontları kullanılır, üçüncü taraf görsel/ses/font indirilmez. Tüm görseller kodla oluşturulur. Tam çevrimdışı çalışma garanti edilmez. Gerçek iPhone/Safari ve Lighthouse sonuçları ayrıca ölçülmelidir.
-
-GitHub Pages herkese açık bir statik yayındır. `noindex` erişim kontrolü sağlamaz; bu projeye gizli kişisel bilgi veya kimlik bilgisi koymayın. Analitik, takip ve izin isteyen API kullanılmaz.
+Kabul testleri keşifleri sıfırlar ve bütün deneyimi dolaşır; kişisel ilerlemeyi korumak için ayrı bir tarayıcı profili kullanın. Güncel sonuçlar ve doğrulama sınırları [test raporunda](./tests/REPORT.md), kapsam eşlemesi [V2 gereksinimlerinde](./docs/V2-REQUIREMENTS.md) bulunur. Gerçek iPhone/Safari, Android dokunmatik kullanım, ekran okuyucu ve Lighthouse ayrı doğrulanmalıdır.

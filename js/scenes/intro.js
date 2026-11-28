@@ -1,3 +1,8 @@
 import { decorateGarden } from '../effects/tulips.js';
 import { $ } from '../utils/dom.js';
-export function create() { return { init() { decorateGarden($('.intro-garden'),'intro'); } }; }
+import { CONTENT } from '../data/content.js';
+import { node,button } from '../core/world-layout.js';
+import { ParticleMorph } from '../effects/particle-morph.js';
+export function create(context) {let off,time=0,finished=false,morph;const opening=node('div','cinematic-opening'),line=node('p','cinematic-line',CONTENT.world.cinematic[0]),canvas=node('canvas','intro-name-canvas','',{'aria-label':'Altın parçacıklarla BÜŞRA'}),skip=button('Girişi geç','skip-intro','text-button');
+  function finish(){finished=true;off?.();off=null;morph?.stop();opening.hidden=true;$('#scene-intro').classList.remove('cinematic-playing');}
+  return {init(){decorateGarden($('.intro-garden'),'intro');opening.append(node('p','eyebrow','AHMET KAAN’DAN BÜŞRA’YA'),line,canvas,skip);$('#scene-intro').append(opening);morph=new ParticleMorph(canvas,context,{sequence:['BÜŞRA'],interval:99});skip.addEventListener('click',finish);const gates=node('div','fairytale-gates','',{'aria-hidden':'true'});gates.append(node('div','gate gate-left'),node('div','gate gate-right'));$('#scene-intro').append(gates);$('#start-experience').addEventListener('click',()=>{$('#scene-intro').classList.add('opening-gates');context.audio.chime('paper');});},enter(){if(finished||context.state.reducedMotion){finish();return;}time=0;opening.hidden=false;$('#scene-intro').classList.add('cinematic-playing');morph.start();off=context.engine.add(dt=>{time+=dt;line.textContent=CONTENT.world.cinematic[Math.min(4,Math.floor(time/2.6))];canvas.classList.toggle('name-visible',time>=8);if(time>=14)finish();});},exit(){finish();},refresh(){if(context.state.reducedMotion)finish();},reset(){finished=false;time=0;$('#scene-intro').classList.remove('opening-gates');}}; }

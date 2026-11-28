@@ -49,7 +49,7 @@ necessary, but must not become runtime dependencies.
 
 ## 3. Core experience
 
-Implement seven complete scenes:
+Implement sixteen complete scenes (V2 extends the original seven):
 
 1. Cinematic introduction.
 2. Interactive animated love letter.
@@ -149,7 +149,7 @@ Avoid uncontrolled animation loops.
 
 ## 8. Interactive garden
 
-Create nine interactive tulips.
+Create 24 unique interactive tulips: 8 yellow, 8 white, 4 pink, 2 lavender, 1 special gold, 1 special pearl.
 
 Each tulip must reveal a unique romantic message.
 
@@ -162,19 +162,19 @@ Include butterflies and golden fireflies.
 All flowers must be accessible using touch,
 mouse and keyboard input.
 
-Unlock the garden surprise after all nine
+Unlock the garden surprise after all 24
 flowers have been discovered.
 
 ## 9. Interactive stars
 
-Create eight discoverable stars.
+Create thirteen discoverable stars: eight heart stars and five BÜŞRA stars.
 
 Each star must contain a meaningful message.
 
 Track discoveries using a Set.
 
 Connect the stars into a heart constellation
-after all eight stars have been discovered.
+after all thirteen stars have been discovered.
 
 The interactive stars must be accessible buttons.
 
@@ -303,12 +303,12 @@ Do not publish sensitive personal material.
 
 Test the following:
 
-- All seven scenes.
+- All sixteen scenes.
 - Forward and backward navigation.
 - Repeated rapid clicks.
 - Letter opening.
-- All nine flower discoveries.
-- All eight star discoveries.
+- All 24 flower discoveries.
+- All 13 star discoveries.
 - Acrostic spelling.
 - Particle heart interactions.
 - Restart functionality.
@@ -359,7 +359,7 @@ Do not delete unrelated user files.
 
 ## 19. Definition of done
 
-The project is complete only when all seven
+The project is complete only when all sixteen
 scenes are implemented and interconnected.
 
 Every visible interactive control must work.
@@ -374,3 +374,41 @@ Known issues and missing assets must be reported.
 
 The final repository must be ready for
 GitHub Pages deployment.
+
+## 20. V2 extension (approved scope)
+
+The sixteen-scene order and complete V2 requirements are documented in
+[docs/V2-REQUIREMENTS.md](./docs/V2-REQUIREMENTS.md). Preserve all original
+technical, accessibility, privacy, lifecycle and deployment constraints.
+
+Add a ten-page fairytale, yellow and white gardens, a Canvas bouquet with
+PNG export, six butterfly letters, eight mood letters (200–400 words each),
+a non-repeating Fisher–Yates deck of 100 original reasons, a wish star,
+six future letters, particle text morphs and a cinematic infinity finale.
+The main love letter has six substantial pages, full reading and text export.
+
+Sender is Ahmet Kaan. All romantic content is centralized through
+js/data/content.js and its local data modules. Do not invent real memories.
+Future content is aspiration; the fairytale is explicitly fictional.
+
+The original seven scene list above is the V1 foundation, not the V2 limit.
+The added scenes must share the existing centralized scene manager.
+Flower discoveries are shared between the main and special gardens.
+Discovery must never gate forward navigation. Provide a chapter selector.
+
+Progress may be stored locally with validated IDs and graceful failures.
+Never persist or transmit wish text. Reset all discoveries on restart.
+Do not publish publicly without an explicit user instruction to publish.
+Run the V2 acceptance suite, browser pointer/keyboard tests, mobile layout
+checks and animation cleanup checks; report unperformed verification.
+
+## 21. User revision — ten chapters
+
+The user explicitly removed original chapters 5, 6, 7, 9, 12 and 15.
+The active flow now contains ten scenes: intro, letter, book, garden,
+butterfly letters, jar, stars, poem, future and finale. This scope supersedes
+the sixteen-scene requirement and standalone yellow/white gardens, bouquet,
+mood letters, wish star and particle-heart scene above. Keep the final and
+sky particle effects, main garden and remaining features. Every main-letter
+and fairytale page must type anew on forward/backward navigation, with
+instant completion controls and reduced-motion support.

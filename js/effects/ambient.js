@@ -13,7 +13,7 @@ export class Ambient {
   draw(dt,time) {
     this.time=time; if(!this.size)return; const {ctx,width,height}=this.size; ctx.clearRect(0,0,width,height);
     for(const s of this.stars) { if(dt) { s.y+=s.speed*dt; if(s.y>height) s.y=0; } const alpha=.25+.6*(Math.sin(time*.5+s.phase)+1)/2; ctx.globalAlpha=alpha; ctx.fillStyle='#d6b6ff'; ctx.beginPath(); ctx.arc(s.x,s.y,s.r,0,Math.PI*2); ctx.fill(); if(s.r>1.4) { ctx.globalAlpha=alpha*.35; ctx.fillRect(s.x-4,s.y-.3,8,.6); ctx.fillRect(s.x-.3,s.y-4,.6,8); } }
-    if(['garden','finale','intro'].includes(this.scene)) {
+    if(['garden','yellow','white','finale','intro','butterfly-letters'].includes(this.scene)) {
       for(const f of this.fireflies) { if(dt) { f.x=(f.x+f.vx*dt+width)%width; f.y=(f.y+(f.vy+Math.sin(time+f.phase)*5)*dt+height)%height; const dx=f.x-this.pointer.x,dy=f.y-this.pointer.y; if(Math.hypot(dx,dy)<75) { f.x+=clamp(dx,-30,30)*dt*.4; f.y+=clamp(dy,-30,30)*dt*.4; } } ctx.globalAlpha=(.2+.8*(Math.sin(time*1.3+f.phase)+1)/2)*(this.scene==='intro'?.4:1); ctx.fillStyle='#f5d69a'; ctx.shadowColor='#f5d69a'; ctx.shadowBlur=10; ctx.beginPath(); ctx.arc(f.x,f.y,f.r,0,Math.PI*2); ctx.fill(); } ctx.shadowBlur=0;
     }
     for(let i=this.sparks.length-1;i>=0;i--) { const p=this.sparks[i]; p.life-=dt; if(p.life<=0) {this.sparks.splice(i,1);continue;} p.x+=p.vx*dt;p.y+=p.vy*dt;ctx.globalAlpha=p.life;ctx.fillStyle='#f5d69a';ctx.fillRect(p.x,p.y,2,2); }

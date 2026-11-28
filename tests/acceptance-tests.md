@@ -75,3 +75,6 @@
 - [x] 47. Göreli kaynak yolları GitHub Pages ile uyumlu.
 - [x] 48. README.md ve AGENTS.md tamamlanmış.
 - [x] 49. Yayın sonrası HTTPS ve kaynak yüklemeleri doğrulanmış.
+# V2 notu
+
+Bu dosyadaki V1 kabul listesi tarihsel temel olarak korunmuştur. Güncel 16 sahne, 24 çiçek, 13 yıldız ve bütün yeni özellikler için [V2 otomatik kabul paketi](./v2-acceptance.js) ve [güncel rapor](./REPORT.md) esas alınır.

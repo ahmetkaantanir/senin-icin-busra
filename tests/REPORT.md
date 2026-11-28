@@ -1,52 +1,43 @@
-# Doğrulama raporu
+# V2 test raporu
 
-Tarih: 28 Kasım 2026. Ortam: Windows, entegre Chromium/Playwright, localhost statik HTTP sunucusu.
+## Güncel revizyon — 10 bölüm
+
+Kullanıcının son isteğiyle eski 5, 6, 7, 9, 12 ve 15. bölümler akıştan ve menüden çıkarıldı. Önceki 16 bölüm/427 kontrol sonuçları aşağıda tarihsel kayıt olarak durur.
+
+- [Güncel kabul paketi](./revised-acceptance.js): **107 kontrol geçti**. On bölüm, ileri/geri geçiş, final kilidi, 24 lale, 13 yıldız, 100 not, gelecek mektupları, yeniden başlatma ve eski/yeni kayıt eşlemesi sınandı.
+- Ana mektubun altı ve masalın on sayfasında boş başlangıç, motor callback’i ile kademeli yazım ve anında tamamlama doğrulandı. İleri/geri ve hızlı geçişler eski yazımı iptal ediyor; sahne çıkışında yazım abonelikleri temizleniyor.
+- 320, 390, 768 ve 1440 px üzerinde onar bölüm: **40 düzen kontrolü geçti**. Yatay taşma veya 44 px altı görünür sahne düğmesi bulunmadı.
+- Azaltılmış harekette yazılar anında tamamlanıyor; mektup kâğıdının ölçek animasyonu da devre dışı bırakıldı.
+- Bu revizyon yayımlanmadı. Fiziksel telefon/Safari doğrulaması yapılmadı.
+
+## Önceki V2 doğrulaması
+
+Tarih: 28 Kasım 2026. Kaynaklar yerel PowerShell HTTP sunucusunda, GitHub Pages proje yolu ile test edildi: `http://localhost:8000/senin-icin-busra/`. Entegre Chromium tarayıcı kullanıldı. V1 raporunun yerine geçer.
 
 ## Gerçekleştirilen kontroller
 
-| Kontrol | Sonuç |
-| --- | --- |
-| Matematik/durum ve uçtan uca etkileşim iddiaları | 47/47 geçti; son kaynak değişikliklerinden sonra tekrarlandı |
-| Kalp denklemi ve simetri | Geçti; iki boyutta 2000 hedef koordinatı sınır içinde |
-| Dokuz lale ve sekiz yıldız | Mesajları ayrı ayrı doğrulandı; tekrar tıklama sayaçları artırmıyor |
-| Mektup, akrostiş, final, sürpriz, sıfırlama | Geçti; Türkçe metinler merkezi içerikle karşılaştırıldı |
-| İleri/geri ve hızlı tıklama | Geçti; bütün geri geçişler, geçiş kilidi ve callback temizliği doğrulandı |
-| Yerleşim taraması | 9 viewport × 7 sahne = 63 kontrol; yatay taşma, ekran dışı düğme ve 44 px altı kontrol bulunmadı |
-| Gerçek pointer tıklaması | 390 px ekranda 9 lalenin taç kısmı ve 8 yıldız Playwright pointer tıklamasıyla keşfedildi |
-| Klavye | Dokuz lale ve canlı sitede yedi sahnenin bütün görünür/etkin düğmeleri gerçek Tab sırasıyla erişildi; sahne başına 3, 4, 13, 12, 4, 5, 5 düğmede eksik yok |
-| Normal hareket | Bahçede 5 kelebek + ambient; iki callback. Kalp 3,2 saniye sonra oluştu; dağıtma sonrası yeniden birleşti. Sahne çıkışında tek ambient callback kaldı |
-| Azaltılmış hareket | Sistem medya tercihiyle motor durdu, callback sayısı 0; sabit parçacık kalp oluştu |
-| Ses | İlk açılışta AudioContext yok; düğme açınca running, kapatınca suspended |
-| Canvas + Storage + AudioContext hataları | Üçü aynı anda devre dışıyken yakalanmamış hata yok; 6. sahne SVG kalp alternatifiyle açıldı, ses kapalı kaldı |
-| Modül yükleme hatası | Mektup isteği kesildiğinde başlangıç sahnesi korundu, kilit kalktı; ağ engeli kaldırılınca yeniden deneme çalıştı |
-| GitHub Pages proje alt yolu | `/senin-icin-busra/` üzerinden modüller, CSS ve SVG kaynakları çalıştı |
-| Harici ağ istekleri | İlk yüklemede 0; font, müzik, CDN ve takip isteği yok |
-| Kaynak boyutu | İlk yükleme Resource Timing örneği yaklaşık 50 KB; JS/CSS/assets kaynak toplamı 65.281 bayt (son küçük metin değişiklikleri hariç) |
-| Metin kontrast tokenları | muted/mor 7,77:1; ana metin/mor 13,07:1; düğme 12,43:1; mektup 10,00:1 |
-| Editör tanılamaları | Hata yok |
-| Canlı GitHub Pages | `built`, HTTPS zorlaması açık; gerçek HTTPS adresinde 47/47 otomatik iddia geçti; JS/Console hatası ve 400+ kaynak yanıtı yok |
+- V2 kabul paketi: son turda **427 kontrol geçti**; içerik uzunluğu, tüm 16 bölüm, 24 çiçek, 13 yıldız, ileri/geri, hızlı geçiş, imza/ay/masal sürprizi, buket Canvas PNG verisi, sekiz duygu/altı gelecek mektubu, 100 notun tekrarsız çekilmesi, tüm yeniden başlatma ve callback temizliği dahil. Önceki iki tur 426 kontrol içeriyordu; kayıtlı ilerleme doğrulaması eklendi.
+- 320, 390, 768 ve 1440 piksel: 16 bölüm × 4 genişlik = **64 düzen kontrolü**. Test çağrısında yatay taşma ve 44 px altındaki görünür sahne düğmeleri bulunmadı.
+- 320 px genişlikte **gerçek Playwright pointer tıklamaları**: ana bahçedeki bütün 24 lale ve 13 yıldız keşfedildi. İki özel lalenin modalı kapatılıp akış sürdürüldü.
+- **Gerçek klavye**: bölüm menüsünden duygu mektuplarına Enter ile geçildi; ilk mektup Enter ile açıldı ve odak okuma alanına taşındı.
+- PNG: Canvas `toBlob()` ile `image/png` türünde, 1000 bayttan büyük gerçek görüntü üretildi. İndirme düğmesi çalıştırıldı, Blob URL ve download bağlantısı oluşturuldu, başarı durumu görüntülendi.
+- LocalStorage erişim/yazma istisnası ve AudioContext oluşturma hatası güvenle karşılandı.
+- Yenileme sonrası 24 çiçek, 13 yıldız, okunan kavanoz notları ve kaldığı bölüm cihaz kaydından geri yüklendi. Kaldığı yerden devam etme kontrolü çalıştı.
+- Sistem `prefers-reduced-motion: reduce` emülasyonunda hareket tercihi etkin, motor durmuş, giriş sinematiği atlanmış ve ses bağlamı henüz oluşturulmamıştı. Gerçek ses düğmesine tıklama AudioContext’i `running` durumuna getirdi; ikinci tıklama susturdu.
+- Hareket açıkken final Canvas üzerinde AHMET KAAN → BÜŞRA → heart → infinity sırası izlendi. Ana kalp 3,5 saniyelik motor çalışmasında birleşti. Kalp sahnesinde iki motor aboneliği vardı; çıkıştan sonra yalnızca ortak atmosfer aboneliği kaldı.
+- Yerel tarayıcıda kalp sahnesinde 179 requestAnimationFrame aralığı ortalama **6,94 ms** ölçüldü. Bu değer bu bilgisayarın/entegre tarayıcının kısa ölçümüdür; fiziksel telefon, Lighthouse sonucu veya garantili FPS değildir.
+- Editör sorun taraması: hata bildirilmedi. Tarayıcı başlangıç ve sahne turlarında uygulama hatası gözlenmedi.
+- Canvas bağlamı yokmuş gibi davranan gerçek tarayıcı kontrolünde kalp SVG alternatifine geçti. Buket SVG alternatifi göründü, lale sayısı 6 olarak güncellendi ve desteklenmeyen PNG indirme düğmesi açıklamayla devre dışı kaldı.
 
-Viewportlar: 320×568, 360×800, 390×844, 430×932, 768×1024, 1024×768, 1366×768, 1920×1080 ve 844×390.
+## Doğrulama sınırları
 
-## Bulunup düzeltilen sorunlar
+- Entegre tarayıcı `download` olayını test aracına iletmedi; işletim sistemi indirme klasörüne dosya yazılması **doğrulanmadı**. Uygulama standart Blob URL + HTML download bağlantısı kullanır; iOS indirme/paylaşma davranışı ayrıca denenmelidir.
+- Gerçek iPhone/Safari, Android, fiziksel dokunmatik ekran, ekran okuyucu ve Lighthouse çalıştırılmadı. Emüle edilen genişlikler gerçek cihaz performansı sayılmaz.
+- DevTools/entegre tarayıcı ile alınan ekran görüntülerinde viewport ölçekleme kaynaklı döşeme artefaktları görüldü. Düzen kontrolleri ekran görüntüsüne değil DOM boyutlarına ve gerçek pointer etkileşimlerine dayanır.
+- Yayın yapılmadı; mevcut canlı sürüm bu yerel değişiklikleri içermez.
 
-Canvas desteği yokken ambient sahne değişiminin null bağlama erişmesi düzeltildi. Tarayıcının başarısız dinamik modül yüklemesini önbelleklemesi nedeniyle yeniden denemede benzersiz sorgu eki kullanıldı. Ses/hareket kontrolleri uzun sahnelerde erişilebilir kalması için sabit konumlandırıldı.
+## Yeniden çalıştırma
 
-## Henüz doğrulanmayanlar
+[v2-acceptance.js](./v2-acceptance.js) davranış testlerini, [math.test.js](./math.test.js) parametrik matematiği, [state.test.js](./state.test.js) benzersiz keşifleri sınar. [acceptance.js](./acceptance.js) ve [layout.js](./layout.js) eski konsol girişlerini V2 testlerine yönlendirir.
 
-Gerçek iPhone/Safari, Android/Samsung Internet, Firefox, Edge, VoiceOver/NVDA ve fiziksel ekran döndürme testleri yapılmadı. Lighthouse, LCP, CLS, pil tüketimi ve sürekli 60 FPS sonucu ölçülmedi; bu puanlar sağlanmış gibi raporlanmaz. Görsel ekran görüntüsü incelemesi masaüstü ve mobil karşılama ile sınırlıdır; diğer sahneler otomatik davranış/yerleşim kontrolleriyle sınandı.
-
-## Canlı yayın notu
-
-`https://ahmetkaantanir.github.io/senin-icin-busra/` mevcut hesap alan adı nedeniyle `https://ahmetkaan.me/senin-icin-busra/` adresine HTTP 301 ile yönlenir. Son adres HTTP 200, güvenli bağlam `true`; 33 kaynakta harici köken isteği yok. Projeye alan adı eklenmedi. Diğer kullanıcı sitesi ayarına dokunulmadı.
-
-## Tekrar çalıştırma
-
-Yerel sunucuyu başlatın. Sayfayı yeni sekmede açıp tarayıcı konsolunda:
-
-```js
-await (await import('./tests/acceptance.js')).runAcceptance()
-await (await import('./tests/layout.js')).inspectLayouts()
-```
-
-`runAcceptance` mevcut hikâye ilerlemesini test için değiştirir. Düzen testini istenen viewportta çalıştırın. Test dosyaları üretim başlangıcında yüklenmez.
+Testler ilerlemeyi sıfırlar. Testten sonra gerçek deneyim için sayfayı yenileyin. Sistem hareket azaltma tercihini ve sesin kullanıcı eylemi olmadan başlamamasını ayrıca kontrol edin.
