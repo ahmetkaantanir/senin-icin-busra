@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080611">
+  <meta name="description" content="Büşra için yıldızlardan, çiçeklerden ve söylenmeyi bekleyen güzel sözlerden oluşan bir hikâye.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Senin İçin, Büşra ♡</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/svg/favicon.svg">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/scenes.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"><div class="nebula"></div><canvas id="ambient-canvas"></canvas><div class="horizon"></div></div>
+  <a class="skip-link" href="#app">Hikâyeye geç</a>
+  <header class="topbar">
+    <a class="wordmark" href="./" aria-label="Senin İçin, Büşra — başlangıç"><span class="brand-star" aria-hidden="true">✧</span> sana ait bir dünya<span class="wordmark-line"></span></a>
+    <div class="experience-controls">
+      <button id="motion-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Animasyonları azalt" title="Animasyonları azalt"><span aria-hidden="true">✧</span><span class="control-label">Hareket</span></button>
+      <button id="audio-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Sesi aç" title="Sesi aç"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="audio-label" class="control-label">Ses kapalı</span></button>
+    </div>
+  </header>
+  <main id="app">
+    <section id="scene-intro" class="scene scene--active intro" aria-labelledby="intro-title">
+      <div class="intro-orbit" aria-hidden="true"><div class="moon"></div><span class="orbit-star orbit-star-one">✧</span><span class="orbit-star orbit-star-two">✦</span><span class="orbit-label" data-text="intro.orbit"></span></div>
+      <div class="scene-content intro-content">
+        <p class="eyebrow intro-reveal" data-text="intro.eyebrow"></p>
+        <h1 id="intro-title" class="intro-reveal"><span data-text="intro.titlePrefix">Senin İçin,</span><em><span data-text="project.recipient">Büşra</span><span class="title-star" aria-hidden="true">✧</span></em></h1>
+        <p class="intro-description intro-reveal" data-text="intro.description"></p>
+        <div class="intro-actions intro-reveal"><button id="start-experience" class="button button-primary" type="button"><span data-text="intro.button"></span><span aria-hidden="true">♡</span></button><p class="quiet-note" data-text="intro.quiet"></p></div>
+      </div>
+      <div class="intro-garden garden-decoration" aria-hidden="true"></div>
+      <div class="intro-bottom"><span class="tiny-star" aria-hidden="true">✦</span><span data-text="intro.signature"></span><span class="bottom-caption">YEDİ SAHNE · TEK BİR SEN</span></div>
+    </section>
+    <section id="scene-letter" class="scene letter-scene" hidden aria-labelledby="letter-title">
+      <div class="scene-content"><p class="eyebrow">KELİMELERE SIĞMAYANLAR</p><h2 id="letter-title" data-text="letter.title"></h2><p class="scene-description" data-text="letter.description"></p>
+        <div class="letter-stage"><div class="envelope"><div class="envelope-back"></div><div class="envelope-flap"></div><div class="envelope-front"></div><button id="letter-seal" class="letter-seal" type="button" aria-expanded="false" aria-controls="letter-paper" aria-label="Mektubun kalp mührünü aç">♡</button><span class="envelope-note">Sadece Büşra açabilir.</span></div>
+        <article id="letter-paper" class="letter-paper" hidden><p class="letter-greeting" data-text="letter.greeting"></p><div id="letter-text" aria-hidden="true"></div><div id="letter-accessible" class="sr-only"></div><p class="signature" data-text="letter.signature"></p><button id="skip-letter" class="text-button" type="button">Yazıyı hemen göster</button></article></div>
+        <button class="button button-primary" data-next type="button" id="letter-next" disabled>Bir bahar sakladım sana <span aria-hidden="true">✿</span></button>
+      </div>
+    </section>
+    <section id="scene-garden" class="scene garden-scene" hidden aria-labelledby="garden-title"><div class="scene-content wide"><p class="eyebrow">SEVGİYLE BÜYÜYEN ŞEYLER</p><h2 id="garden-title" data-text="garden.title"></h2><p class="scene-description" data-text="garden.description"></p>
+      <div class="discovery-message" id="flower-message" role="status" aria-live="polite" data-text="garden.initial"></div>
+      <div id="garden-container" class="interactive-garden"><div class="garden-ground" aria-hidden="true"></div><div id="butterfly-container"></div></div>
+      <div class="discovery-status"><span class="discovery-line"></span><span id="garden-progress">0 / 9 çiçek keşfedildi</span><span class="discovery-line"></span></div>
+      <p id="garden-surprise" class="completion-message" hidden data-text="garden.surprise"></p>
+      <button class="button button-primary" data-next type="button">Bir de gökyüzüne bak <span aria-hidden="true">✧</span></button>
+    </div></section>
+    <section id="scene-stars" class="scene stars-scene" hidden aria-labelledby="stars-title"><div class="scene-content wide"><p class="eyebrow">AYNI GÖKYÜZÜNÜN ALTINDA</p><h2 id="stars-title" data-text="sky.title"></h2><p class="scene-description" data-text="sky.description"></p>
+      <div id="star-container" class="star-map"><svg id="constellation" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 35 L22 16 L9 38 L25 65 L50 90 L75 65 L91 38 L78 16 Z"/></svg></div>
+      <div id="star-message" class="discovery-message" role="status" aria-live="polite" data-text="sky.initial"></div><p id="stars-progress" class="discovery-status">0 / 8 yıldız keşfedildi</p><p id="sky-surprise" class="completion-message" hidden data-text="sky.surprise"></p>
+      <button class="button button-primary" data-next type="button">İsminin izinde <span aria-hidden="true">♡</span></button>
+    </div></section>
+    <section id="scene-poem" class="scene poem-scene" hidden aria-labelledby="poem-title"><div class="scene-content poem-content"><p class="eyebrow">BEŞ HARF, SAYISIZ DUYGU</p><h2 id="poem-title" data-text="poetry.title"></h2><div id="acrostic-poem"></div><p class="poem-ending" data-text="poetry.ending"></p><button class="button button-primary" data-next type="button">Kalbimde bir yer var <span aria-hidden="true">♡</span></button></div></section>
+    <section id="scene-heart" class="scene heart-scene" hidden aria-labelledby="heart-title"><div class="scene-content"><p class="eyebrow">BÜTÜN YOLLAR SANA ÇIKIYOR</p><h2 id="heart-title" data-text="heart.title"></h2><div class="heart-stage"><canvas id="heart-canvas" aria-hidden="true"></canvas><img class="static-heart" src="./assets/svg/heart.svg" alt="Pembe bir kalp" hidden><button id="scatter-heart" class="heart-touch" type="button" aria-label="Kalbi dağıt ve yeniden birleştir"></button><span class="heart-hint">Kalbe dokun. Yeniden seni bulsun.</span></div><p class="scene-description" data-text="heart.message"></p><button class="button button-primary" data-next type="button">Son bir şey daha… <span aria-hidden="true">✧</span></button></div></section>
+    <section id="scene-finale" class="scene finale-scene" hidden aria-labelledby="finale-title"><div class="finale-garden garden-decoration" aria-hidden="true"></div><div class="scene-content finale-content"><p class="eyebrow">SONSUZLUĞA KÜÇÜK BİR NOT</p><h2 id="finale-title" data-text="finale.title"></h2><div class="finale-heart-stage"><canvas id="final-heart" aria-hidden="true"></canvas><img class="static-heart" src="./assets/svg/heart.svg" alt="Pembe bir kalp" hidden></div><div id="final-message" class="final-message"></div><div class="final-actions"><button id="final-surprise" class="button button-primary" type="button" aria-expanded="false" aria-controls="surprise-message">Sürprizimi aç <span aria-hidden="true">✦</span></button><button id="restart-experience" class="text-button" type="button">Hikâyemizi yeniden yaşa</button></div><p id="surprise-message" class="surprise-message" hidden data-text="finale.surprise"></p><p class="final-signature" data-text="finale.signature"></p></div></section>
+  </main>
+  <nav id="scene-navigation" class="scene-navigation" aria-label="Hikâye kontrolleri" hidden><button id="previous-scene" class="text-button" type="button">Önceki sahne</button><div class="progress-wrap"><div id="scene-dots" class="scene-dots" aria-hidden="true"></div><progress id="experience-progress" value="1" max="7" aria-label="Hikâye ilerlemesi"></progress></div><span id="scene-counter">01 / 07</span></nav>
+  <div id="announcements" class="sr-only" aria-live="polite"></div>
+  <p id="error-message" class="error-message" role="status" hidden></p>
+  <noscript><div class="noscript-note">İyi ki varsın, Büşra. Bu interaktif hikâye için tarayıcında JavaScript'i etkinleştir.</div></noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

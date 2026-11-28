@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+  --color-bg: #080611;
+  --color-bg-secondary: #170d29;
+  --color-purple: #35204d;
+  --color-primary: #f48fb1;
+  --color-primary-light: #ffb7d5;
+  --color-text: #fff1f5;
+  --color-lavender: #d6b6ff;
+  --color-gold: #f5d69a;
+  --color-text-muted: #c9b9d5;
+  --color-glass: rgb(255 255 255 / .04);
+  --color-border: rgb(255 255 255 / .13);
+  --color-stem: #678c81;
+  --color-leaf-dark: #1c3d3c;
+  --color-paper: #f8e9e3;
+  --color-ink: #49303e;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --shadow-glow: 0 0 35px rgb(244 143 177 / .25);
+  --font-heading: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --font-body: 'Segoe UI', sans-serif;
+  --font-letter: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --transition-fast: 200ms;
+  --transition-normal: 450ms;
+  --transition-scene: 900ms;
+}

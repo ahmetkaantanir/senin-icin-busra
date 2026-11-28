@@ -1,0 +1,12 @@
+@keyframes reveal { from { opacity: 0; transform: translateY(16px); filter: blur(5px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+.intro-reveal { animation: reveal 1.4s both; }.intro .eyebrow { animation-delay: .3s; }.intro h1 { animation-delay: .6s; }.intro-description { animation-delay: 1s; }.intro-actions { animation-delay: 1.3s; }
+@keyframes paperReveal { from { opacity: 0; transform: translateY(60px) scale(.7); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes flowerSway { 0%,100% { rotate: -2deg; } 50% { rotate: 2deg; } }
+@keyframes wingFlap { 0%,100% { scale: 1 1; } 50% { scale: .25 1; } }
+@keyframes starPulse { 0%,100% { opacity: .4; scale: .85; } 50% { opacity: 1; scale: 1.15; } }
+@keyframes poemReveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes spark { from { opacity: 1; transform: translate(0,0) scale(.5); } to { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(1.2); } }
+@keyframes starToHeart { 0% { opacity: 0; scale: .2; } 50% { opacity: 1; scale: 1.8; } 100% { content: '♡'; scale: 1; } }
+[hidden] *,body.page-hidden * { animation-play-state: paused !important; }
+html.reduced-motion *,html.reduced-motion *::before,html.reduced-motion *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration: .01ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

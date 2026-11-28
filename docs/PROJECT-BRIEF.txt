@@ -1,0 +1,4552 @@
+This is a copy of a shared ChatGPT chat. It won't be added to memory.
+
+Report conversation
+Önceki sohbetimizde hazırladığımız “Senin İçin, Büşra” isimli romantik interaktif web projesinin 28 maddelik kapsamlı geliştirme dokümanını bul.
+
+Bütün maddeleri eksiksiz olarak bu sohbete aktar. Hiçbir maddeyi özetleme veya atlama.
+
+Frontend tasarımı, renk paleti, sinematik karşılama, animasyonlu aşk mektubu, interaktif lale bahçesi, kelebekler, ateş böcekleri, yıldız keşfi, akrostiş şiir, parçacıklardan oluşan kalp, JavaScript algoritmaları, dosya mimarisi, ses sistemi, mobil optimizasyon, güvenlik, performans, AGENTS.md, Codex promptları, kabul testleri ve GitHub Pages yayınlama aşamalarının tamamını dahil et.
+
+Görsel tasarım örneklerini ve kodları da koru.
+
+Projeyi VS Code içerisinde Codex kullanarak geliştireceğim. Bu sohbeti doğrudan Codex ile paylaşacağım için bütün talimatları, Codex'in projeyi baştan sona anlayıp geliştirebileceği şekilde aktar.
+
+Veritabanı, backend, ücretli servis ve özel alan adı kullanılmayacak. Proje HTML, CSS ve JavaScript ile geliştirilecek.
+Show more
+10m 27s düşündü
+Senin İçin, Büşra — İnteraktif Romantik Web Projesi
+
+Önceki sohbetimizin 27 Kasım tarihli konuşma geçmişindeki proje talebini görebiliyorum. Ancak özgün 28 maddelik asistan yanıtının tam metnine erişemedim. Dolayısıyla aşağıdaki dokümanın önceki yanıtın birebir kopyası olduğunu söyleyemem.
+
+Bunun yerine belirttiğin bütün özellikleri kapsayan, VS Code içerisindeki Codex'e doğrudan aktarabileceğin, 28 maddelik kapsamlı bir geliştirme dokümanını yeniden oluşturuyorum. Kod örnekleri, algoritmalar, tasarım referansları, proje mimarisi, geliştirme talimatları ve kabul testleri de içerisinde bulunacak.
+
+A. PROJENİN KONSEPTİ VE TASARIMI
+1. Projenin kimliği ve temel amacı
+
+Özellik
+
+	
+
+Açıklama
+
+
+
+
+Proje adı
+
+	
+
+Senin İçin, Büşra
+
+
+
+
+İngilizce proje adı
+
+	
+
+For You, Büşra
+
+
+
+
+GitHub depo adı
+
+	
+
+senin-icin-busra
+
+
+
+
+Proje türü
+
+	
+
+İnteraktif romantik web deneyimi
+
+
+
+
+Frontend
+
+	
+
+HTML5, CSS3, JavaScript
+
+
+
+
+Backend
+
+	
+
+Kullanılmayacak
+
+
+
+
+Veritabanı
+
+	
+
+Kullanılmayacak
+
+
+
+
+Hosting
+
+	
+
+GitHub Pages
+
+
+
+
+Alan adı
+
+	
+
+Ücretsiz GitHub Pages adresi
+
+
+
+
+Geliştirme ortamı
+
+	
+
+Visual Studio Code
+
+
+
+
+Kodlama asistanı
+
+	
+
+Codex
+
+
+
+
+Tasarım yaklaşımı
+
+	
+
+Sinematik, romantik, masalsı
+
+
+
+
+Dil
+
+	
+
+Türkçe
+
+
+
+
+Maliyet
+
+	
+
+Ücretsiz
+
+Bu proje sıradan bir sevgiliye özel hazırlanmış web sitesi olmayacak. Büşra'nın bağlantıya tıklamasıyla başlayan, ilerledikçe yeni sürprizlerin açıldığı, duygusal ve interaktif bir dijital hikâye olacak.
+
+Projenin ana fikri şu:
+
+Bir insanın başka bir insana söylemek istediği güzel şeylerin; yıldızlara, çiçeklere, kelebeklere, mektuplara ve küçük sürprizlere dönüştüğü dijital bir dünya.
+
+Site içerisinde reklam, üyelik, giriş ekranı, kullanıcı hesabı veya gereksiz menüler bulunmayacak. Bütün deneyim Büşra'ya özel hazırlanacak.
+
+2. Projenin genel görsel konsepti
+Animasyonlu aşk mektubu
+İnteraktif lale bahçesi
+Yıldız keşfi
+Parçacıklardan oluşan kalp
+Yeniden oluşturulan tasarım için görsel referanslar. Bunlar projenin nihai ekran görüntüleri değildir.
+
+Tasarımın temel özellikleri:
+
+Koyu gece atmosferi.
+
+Yumuşak pembe ve mor ışık geçişleri.
+
+Cam efekti kullanılan yarı saydam bileşenler.
+
+Yavaş hareket eden yıldızlar.
+
+Romantik tipografi.
+
+Fareye ve dokunmaya tepki veren nesneler.
+
+Gerçekçi hissiyat veren çiçek animasyonları.
+
+Sinematik sahne geçişleri.
+
+Yumuşak parıltılar ve ışık efektleri.
+
+Gözü yormayan, abartısız animasyonlar.
+
+Hazır kurumsal web sitesi şablonlarına benzememeli. Her bölüm, hikâyenin yeni bir sahnesi gibi hissettirmeli.
+
+3. Renk paleti ve tasarım sistemi
+
+Gece siyahı
+
+Ana arka plan
+
+#080611
+
+Derin mor
+
+İkincil arka plan
+
+#170D29
+
+Gece lavantası
+
+Atmosfer ve gölgeler
+
+#35204D
+
+Romantik pembe
+
+Ana vurgu
+
+#F48FB1
+
+Pudra pembesi
+
+Çiçekler ve ışıklar
+
+#FFB7D5
+
+İnci beyazı
+
+Ana metinler
+
+#FFF1F5
+
+Lavanta
+
+Yıldızlar ve kelebekler
+
+#D6B6FF
+
+Altın ışık
+
+Ateş böcekleri
+
+#F5D69A
+
+Bütün renkler CSS değişkenleriyle yönetilecek. Herhangi bir bölümde rastgele renk tanımlanmayacak.
+
+CSS
+:root {
+    --color-bg: #080611;
+    --color-bg-secondary: #170D29;
+    --color-purple: #35204D;
+
+    --color-primary: #F48FB1;
+    --color-primary-light: #FFB7D5;
+    --color-text: #FFF1F5;
+    --color-lavender: #D6B6FF;
+    --color-gold: #F5D69A;
+
+    --color-text-muted: #C9B9D5;
+    --color-glass: rgba(255, 255, 255, 0.06);
+    --color-border: rgba(255, 255, 255, 0.12);
+
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 32px;
+
+    --shadow-glow: 0 0 35px rgba(244, 143, 177, 0.25);
+
+    --transition-fast: 200ms;
+    --transition-normal: 450ms;
+    --transition-scene: 900ms;
+}
+
+Arka plan örneği:
+
+CSS
+body {
+    margin: 0;
+    color: var(--color-text);
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #35204D 0%,
+            #170D29 40%,
+            #080611 80%
+        );
+    min-height: 100dvh;
+}
+Tipografi
+
+Başlıklarda romantik, zarif ve serif karakterli bir yazı tipi; açıklamalarda okunabilir sade bir yazı tipi; mektup ve şiirlerde el yazısını andıran bir tipografi kullanılacak.
+
+Önerilen fontlar:
+
+Kullanım
+
+	
+
+Font
+
+
+
+
+Büyük başlıklar
+
+	
+
+Playfair Display
+
+
+
+
+Normal metin
+
+	
+
+Poppins
+
+
+
+
+Mektup
+
+	
+
+Cormorant Garamond
+
+
+
+
+İmza
+
+	
+
+Dancing Script
+
+Fontlar mümkünse lisanslarına uygun olarak yerel WOFF2 dosyaları biçiminde saklanacak. Font yüklenemediğinde sistem fontları devreye girecek. Site harici font servislerine bağımlı olmayacak.
+
+4. Kullanıcı deneyimi ve hikâye akışı
+
+Proje birbirini tamamlayan sahnelerden oluşacak.
+
+SAHNE 01
+
+Sinematik karşılama
+
+Büşra'nın ismi ve yıldızlarla başlayan giriş
+SAHNE 02
+
+Gizli aşk mektubu
+
+Dokunarak açılan mühürlü zarf
+SAHNE 03
+
+Büşra'nın lale bahçesi
+
+Her çiçekte ayrı bir romantik mesaj
+SAHNE 04
+
+Bizim gökyüzümüz
+
+Keşfedilmeyi bekleyen anlamlı yıldızlar
+SAHNE 05
+
+BÜŞRA akrostişi
+
+Harf harf ortaya çıkan özel şiir
+SAHNE 06
+
+Kalbin oluşumu
+
+Binlerce parçacığın bir kalbe dönüşmesi
+SAHNE 07
+
+Son sürpriz
+
+Final mesajı ve sonsuzluk hissi
+
+Kullanıcı deneyimi kuralları:
+
+Site açıldığında bütün içerikler aynı anda gösterilmeyecek.
+
+Her sahnenin kendi duygusal atmosferi olacak.
+
+Bir sahneden diğerine geçiş kararma, bulanıklık veya yumuşak ışık animasyonuyla yapılacak.
+
+Kullanıcı bir sonraki sahneye kendi isteğiyle geçecek.
+
+İlerleme göstergesi bulunacak.
+
+Önceki sahneye dönme imkânı olacak.
+
+Mobil cihazlarda dokunmatik kontroller kullanılacak.
+
+Sayfalar arasında gerçek sayfa yenilemesi yapılmayacak.
+
+JavaScript üzerinden sahne durumları yönetilecek.
+
+Kullanıcı isterse deneyimi baştan başlatabilecek.
+
+Ses açma ve kapatma kontrolü her sahnede erişilebilir olacak.
+
+B. İNTERAKTİF SAHNELER
+5. Sinematik karşılama ekranı
+
+Büşra bağlantıya tıkladığı anda karşısına yıldızlarla kaplı karanlık, romantik bir gökyüzü çıkacak.
+
+SADECE SANA AİT BİR HİKÂYE
+Senin İçin, Büşra
+
+Bazı insanlar hayatımıza gelir, bazıları ise hayatımızın anlamı olur.
+
+Hikâyemize Başla ♡
+Etkileşimli karşılama taslağı
+Animasyon sıralaması
+
+Süre
+
+	
+
+Gerçekleşecek işlem
+
+
+
+
+0–0,5 saniye
+
+	
+
+Koyu arka plan
+
+
+
+
+0,5–1,5 saniye
+
+	
+
+Yıldızların görünmeye başlaması
+
+
+
+
+1,5–2,5 saniye
+
+	
+
+Küçük giriş yazısının belirmesi
+
+
+
+
+2,5–3,5 saniye
+
+	
+
+Büşra isminin ortaya çıkması
+
+
+
+
+3,5–4,5 saniye
+
+	
+
+Romantik açıklama
+
+
+
+
+4,5–5 saniye
+
+	
+
+Başlatma butonu
+
+Bu animasyonlar kullanıcıyı zorunlu olarak bekletmeyecek. Animasyonları azaltma tercihi bulunan cihazlarda içerik doğrudan gösterilecek.
+
+HTML örneği:
+
+HTML
+<section id="scene-intro" class="scene scene--active">
+    <canvas id="intro-stars" aria-hidden="true"></canvas>
+
+    <div class="intro-content">
+        <span class="intro-eyebrow">
+            Sadece sana ait bir hikâye
+        </span>
+
+        <h1>Senin İçin, Büşra</h1>
+
+        <p>
+            Bazı insanlar hayatımıza gelir,
+            bazıları ise hayatımızın anlamı olur.
+        </p>
+
+        <button id="start-experience" type="button">
+            Hikâyemize Başla ♡
+        </button>
+    </div>
+</section>
+
+Başlık animasyonu:
+
+CSS
+@keyframes cinematicReveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+.intro-content h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    color: var(--color-primary-light);
+    animation: cinematicReveal 1.8s ease both;
+    text-shadow: 0 0 35px rgba(244, 143, 177, .4);
+}
+6. Animasyonlu aşk mektubu
+
+Karşılama sonrasında Büşra'nın karşısına kapalı bir zarf çıkacak. Zarfın üzerinde küçük bir kalp mührü ve şu ifade bulunacak:
+
+Sadece Büşra açabilir.
+
+Mührü aç
+Etkileşimli mektup taslağı
+Mektup animasyonunun çalışma mantığı
+
+Zarf başlangıçta kapalı olacak.
+
+Kullanıcı kalp mührüne dokunacak.
+
+Mühür hafifçe parlayarak kaybolacak.
+
+Zarfın üst kapağı üç boyutlu dönüşle açılacak.
+
+Mektup zarfın içinden yukarı çıkacak.
+
+Kâğıt genişleyerek okunabilir hâle gelecek.
+
+Metinler sırayla belirecek.
+
+Son satırda imza görünecek.
+
+Sonraki sahne butonu aktif olacak.
+
+CSS örneği:
+
+CSS
+.envelope {
+    position: relative;
+    perspective: 1000px;
+}
+
+.envelope-flap {
+    transform-origin: top center;
+    transition: transform 900ms ease;
+}
+
+.envelope.is-open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.letter-paper {
+    transform: translateY(0);
+    transition:
+        transform 1000ms ease,
+        opacity 600ms ease;
+}
+
+.envelope.is-open .letter-paper {
+    transform: translateY(-35%);
+}
+
+.letter-seal {
+    transition: opacity 350ms, transform 350ms;
+}
+
+.envelope.is-open .letter-seal {
+    opacity: 0;
+    transform: scale(1.4);
+    pointer-events: none;
+}
+
+JavaScript kontrolü:
+
+JavaScript
+const envelope = document.querySelector(".envelope");
+const seal = document.querySelector(".letter-seal");
+
+let letterOpened = false;
+
+seal.addEventListener("click", () => {
+    if (letterOpened) return;
+
+    letterOpened = true;
+    envelope.classList.add("is-open");
+
+    seal.setAttribute("aria-expanded", "true");
+
+    revealLetter();
+});
+
+Mektup içeriği JavaScript dosyalarının içerisinde dağınık biçimde yazılmayacak. Merkezi içerik dosyasından alınacak.
+
+7. Daktilo efekti ve romantik metin animasyonları
+
+Mektup, şiir ve final mesajında kullanılabilecek bir metin animasyon sistemi oluşturulacak.
+
+Bu sistemin amacı:
+
+Türkçe karakterleri düzgün göstermek.
+
+Metinleri karakter veya kelime bazında yazdırmak.
+
+İstenirse animasyonu atlamak.
+
+Bir sahneden çıkıldığında işlemi durdurmak.
+
+Aynı anda birden fazla gereksiz zamanlayıcı çalıştırmamak.
+
+Ekran okuyucular için erişilebilir olmak.
+
+Örnek algoritma:
+
+JavaScript
+export async function typeText(
+    element,
+    text,
+    {
+        speed = 35,
+        signal,
+        reducedMotion = false
+    } = {}
+) {
+    const characters = Array.from(text);
+
+    element.textContent = "";
+
+    if (reducedMotion) {
+        element.textContent = text;
+        return;
+    }
+
+    for (const character of characters) {
+        if (signal?.aborted) return;
+
+        element.textContent += character;
+
+        await new Promise(resolve => {
+            setTimeout(resolve, speed);
+        });
+    }
+}
+
+Kullanım:
+
+JavaScript
+const controller = new AbortController();
+
+typeText(
+    document.querySelector("#letter-text"),
+    "İyi ki varsın, Büşra'm.",
+    {
+        speed: 45,
+        signal: controller.signal
+    }
+);
+
+// Sahne kapatıldığında:
+controller.abort();
+
+Uzun mektupların tamamının yazılmasını beklemek zorunlu olmayacak. Kullanıcı dokunduğunda metnin tamamını gösterebilecek.
+
+Emoji ve birleşik Unicode karakterleri için üretim sürümünde Intl.Segmenter desteği de değerlendirilecek.
+
+8. İnteraktif lale bahçesi
+
+Bu bölüm projenin en önemli görsel sahnelerinden biri olacak.
+
+Başlık:
+
+Senin için bir bahçe yetiştirdim...
+
+Alt açıklama:
+
+Her çiçeğin içinde sana söylemek istediğim bir şey saklı. Dokun ve keşfet.
+
+Bahçede pembe, beyaz, sarı ve lavanta tonlarında laleler bulunacak. Çiçekler rüzgâr etkisiyle hafifçe sallanacak. Büşra herhangi bir laleye dokunduğunda o çiçek parlayacak ve içerisindeki romantik mesaj açılacak.
+
+Büşra'nın Bahçesi
+Bir laleye dokun ve içindeki mesajı keşfet.
+
+Her çiçeğin içinde bir parça sevgim var.
+
+0/9
+Çalışan etkileşim örneği
+Çiçeklerin içerikleri
+
+Lale
+
+	
+
+Saklı mesaj
+
+
+
+
+1
+
+	
+
+Gülüşün, en karanlık günümü bile aydınlatıyor.
+
+
+
+
+2
+
+	
+
+Yanında olduğumda dünya biraz daha güzel.
+
+
+
+
+3
+
+	
+
+İyi ki yollarımız kesişmiş.
+
+
+
+
+4
+
+	
+
+Seninle geçen her an benim için kıymetli.
+
+
+
+
+5
+
+	
+
+Gözlerinde huzuru buluyorum.
+
+
+
+
+6
+
+	
+
+En güzel tesadüfüm sensin.
+
+
+
+
+7
+
+	
+
+Seni her geçen gün daha çok seviyorum.
+
+
+
+
+8
+
+	
+
+Dilerim bütün baharlarım seninle geçsin.
+
+
+
+
+9
+
+	
+
+Bu bahçenin en güzel çiçeği sensin.
+
+Gerçek projede laleler SVG ile çizilecek. Böylelikle telefon ekranlarında bulanıklaşmayacak ve büyük görsel dosyalarına ihtiyaç duyulmayacak.
+
+Çiçekler farklı boyutlarda, farklı derinliklerde ve farklı animasyon gecikmeleriyle yerleştirilecek.
+
+CSS
+@keyframes flowerSway {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+.flower {
+    transform-origin: bottom center;
+
+    animation: flowerSway
+        var(--sway-duration, 5s)
+        ease-in-out
+        infinite;
+
+    animation-delay: var(--sway-delay, 0s);
+}
+
+.flower.is-discovered {
+    filter: drop-shadow(
+        0 0 12px rgba(255, 183, 213, .65)
+    );
+}
+
+Keşfedilen çiçekler Set veri yapısında saklanacak:
+
+JavaScript
+const discoveredFlowers = new Set();
+
+function discoverFlower(id) {
+    const flower = CONTENT.flowers.find(
+        item => item.id === id
+    );
+
+    if (!flower) return;
+
+    discoveredFlowers.add(id);
+
+    showFlowerMessage(flower.message);
+
+    updateGardenProgress(
+        discoveredFlowers.size,
+        CONTENT.flowers.length
+    );
+
+    if (
+        discoveredFlowers.size === CONTENT.flowers.length
+    ) {
+        unlockGardenSurprise();
+    }
+}
+
+Aynı çiçeğe birden fazla tıklanması keşif sayısını artırmayacak.
+
+Bütün çiçekler keşfedildiğinde bahçenin ortasında büyük bir ışık oluşacak ve şu mesaj gösterilecek:
+
+Dünyadaki bütün çiçekleri bir araya getirsem de senin gülüşün kadar güzel bir bahçe yetiştiremem.
+
+9. Kelebek animasyon sistemi
+13
+
+Bahçenin içerisinde uçuşan kelebekler olacak. Bunlar dekoratif olarak sabit duran GIF dosyaları olmayacak; JavaScript ve CSS ile hareketleri yönetilen nesneler olacak.
+
+Kelebeklerin özellikleri:
+
+Rastgele ama yumuşak hareket rotaları.
+
+Kanat çırpma animasyonu.
+
+Farklı uçuş hızları.
+
+Farklı büyüklükler.
+
+Fareye yaklaşıldığında hafif yön değiştirme.
+
+Dokunulduğunda küçük ışık parçacıkları oluşturma.
+
+Bazı kelebeklerin gizli mesaj taşıması.
+
+Ekran sınırları içerisinde kalmaları.
+
+Mobil cihazlarda sayılarının azaltılması.
+
+Önerilen kelebek sayıları:
+
+Cihaz
+
+	
+
+Kelebek sayısı
+
+
+
+
+Masaüstü
+
+	
+
+7–10
+
+
+
+
+Tablet
+
+	
+
+5–7
+
+
+
+
+Telefon
+
+	
+
+3–5
+
+
+
+
+Azaltılmış hareket modu
+
+	
+
+0–2
+
+Kelebekler SVG ile çizilebilir.
+
+SVG
+
+Kanat çırpma animasyonu:
+
+CSS
+.butterfly-svg {
+    overflow: visible;
+    filter: drop-shadow(
+        0 0 8px rgba(214, 182, 255, .6)
+    );
+}
+
+.wing {
+    transform-box: view-box;
+    transform-origin: 50% 50%;
+    animation: wingFlap 420ms ease-in-out infinite;
+}
+
+@keyframes wingFlap {
+    0%, 100% {
+        transform: scaleX(1);
+    }
+
+    50% {
+        transform: scaleX(.25);
+    }
+}
+
+Kelebeklerin uçuş yönü için sinüs ve kosinüs fonksiyonları kullanılabilir.
+
+JavaScript
+class Butterfly {
+    constructor(width, height) {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+
+        this.speed = 20 + Math.random() * 30;
+        this.phase = Math.random() * Math.PI * 2;
+
+        this.direction = Math.random() * Math.PI * 2;
+    }
+
+    update(time, deltaTime, width, height) {
+        this.direction +=
+            Math.sin(time * 0.6 + this.phase)
+            * deltaTime;
+
+        this.x +=
+            Math.cos(this.direction)
+            * this.speed
+            * deltaTime;
+
+        this.y +=
+            Math.sin(this.direction)
+            * this.speed
+            * deltaTime;
+
+        if (this.x < 0 || this.x > width) {
+            this.direction = Math.PI - this.direction;
+        }
+
+        if (this.y < 0 || this.y > height) {
+            this.direction = -this.direction;
+        }
+
+        this.x = Math.max(0, Math.min(width, this.x));
+        this.y = Math.max(0, Math.min(height, this.y));
+    }
+}
+
+Animasyon hesaplamaları ekran yenileme hızından bağımsız olacak. Bunun için deltaTime kullanılacak.
+
+Gizli mesaj taşıyan kelebeğe dokunulduğunda şu metin açılabilir:
+
+Bir kelebek kadar özgür, bir çiçek kadar güzel, bir yıldız kadar eşsizsin.
+
+10. Ateş böcekleri ve çevresel parçacık sistemi
+
+Bahçe sahnesinin atmosferini kuvvetlendirmek için küçük altın renkli ışık noktaları oluşturulacak.
+
+Bu parçacıklar:
+
+Sürekli aynı parlaklıkta durmayacak.
+
+Yavaşça yanıp sönecek.
+
+Rastgele yönlere hareket edecek.
+
+Bahçenin önünde ve arkasında farklı derinliklerde bulunacak.
+
+Fare hareketlerinden çok hafif etkilenecek.
+
+Dokunmatik kontrolleri engellemeyecek.
+
+Sahne kapatıldığında çalışmayı durduracak.
+
+Ateş böceklerinin her biri için ayrı HTML elementi oluşturmak yerine Canvas 2D kullanılacak. Bu sayede DOM gereksiz şekilde büyümeyecek.
+
+JavaScript
+class Firefly {
+    constructor(width, height) {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+
+        this.radius = 1 + Math.random() * 2;
+
+        this.phase = Math.random() * Math.PI * 2;
+
+        this.speedX = (Math.random() - 0.5) * 12;
+        this.speedY = (Math.random() - 0.5) * 10;
+    }
+
+    update(time, dt, width, height) {
+        this.x += this.speedX * dt;
+
+        this.y += (
+            this.speedY
+            + Math.sin(time + this.phase) * 5
+        ) * dt;
+
+        if (this.x < 0) this.x = width;
+        if (this.x > width) this.x = 0;
+
+        if (this.y < 0) this.y = height;
+        if (this.y > height) this.y = 0;
+    }
+
+    draw(ctx, time) {
+        const alpha =
+            0.3 + 0.7 *
+            ((Math.sin(time * 1.5 + this.phase) + 1) / 2);
+
+        ctx.save();
+
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = "#F5D69A";
+        ctx.shadowColor = "#F5D69A";
+        ctx.shadowBlur = 12;
+
+        ctx.beginPath();
+
+        ctx.arc(
+            this.x,
+            this.y,
+            this.radius,
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fill();
+        ctx.restore();
+    }
+}
+
+Canvas yerleşimi:
+
+CSS
+.ambient-canvas {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+.scene-content {
+    position: relative;
+    z-index: 2;
+}
+
+Başlangıç parçacık bütçesi masaüstünde 60, tablette 35, telefonda 20 ateş böceği olacak. Performans durumuna göre bu değerler dinamik olarak azaltılabilecek.
+
+11. Yıldız keşfi — Bizim gökyüzümüz
+
+Bahçe tamamlandıktan sonra ekran yavaşça kararacak. Çiçeklerin yerini geniş bir gece gökyüzü alacak.
+
+Bölüm başlığı:
+
+Gökyüzündeki her yıldızın bir anlamı olsaydı, benimkilerin hepsi seni anlatırdı.
+
+Büşra gökyüzünde belirli yıldızlara dokunarak romantik mesajlar keşfedecek. Arka planda görülen küçük yıldızlar dekoratif olacak. Keşfedilebilir yıldızlar daha parlak olacak ve yumuşak bir ışık halkası taşıyacak.
+
+Bizim Gökyüzümüz
+Code execution is disabled for this workspace.
+
+Parlayan yıldızlara dokun. Her birinde sana ait bir anlam var.
+
+0/8 yıldız
+Yıldızların teknik mimarisi
+
+Dekoratif yıldızlar Canvas üzerinden çizilecek. Tıklanabilir yıldızlar ise erişilebilir HTML butonları olacak.
+
+Her yıldızın koordinatı yüzde cinsinden belirlenecek. Böylece ekran boyutu değiştiğinde yıldızlar olması gereken konumlarını koruyacak.
+
+JavaScript
+export const stars = [
+    {
+        id: "star-01",
+        x: 50,
+        y: 35,
+        title: "Gülüşün",
+        message: "Gülüşün bütün yıldızlardan daha güzel."
+    },
+    {
+        id: "star-02",
+        x: 22,
+        y: 16,
+        title: "Huzur",
+        message: "Senin yanında huzuru buluyorum."
+    },
+    {
+        id: "star-03",
+        x: 78,
+        y: 16,
+        title: "Umut",
+        message: "Yarınları seninle düşünmek güzel."
+    }
+];
+JavaScript
+function createStar(star, container) {
+    const button = document.createElement("button");
+
+    button.className = "interactive-star";
+    button.type = "button";
+
+    button.style.left = `${star.x}%`;
+    button.style.top = `${star.y}%`;
+
+    button.textContent = "✦";
+
+    button.setAttribute(
+        "aria-label",
+        `${star.title} yıldızını keşfet`
+    );
+
+    button.addEventListener("click", () => {
+        discoverStar(star.id);
+    });
+
+    container.append(button);
+}
+
+Bütün yıldızlar keşfedildiğinde özel yıldızlar SVG çizgileri ile birbirine bağlanacak ve kalp biçiminde bir takımyıldızı ortaya çıkacak.
+
+Bu sahne için astronomi API'si veya herhangi bir harici servis kullanılmayacak.
+
+12. BÜŞRA akrostiş şiiri
+
+Yıldız sahnesinin sonunda yıldızlardan bazıları yavaşça aşağı süzülecek ve Büşra'nın ismini oluşturacak.
+
+Ardından her harfe karşılık gelen şiir satırı ortaya çıkacak.
+
+İsminin Her Harfinde Sen
+B
+
+Bir ömre sığdırmak istediğim en güzel hikâyemsin.
+
+Ü
+
+Ümitlerimin en güzel yanı, yarınlarımın en özel düşüsün.
+
+Ş
+
+Şu dünyada kalbimin en huzurlu yerisin.
+
+R
+
+Ruhuma dokunan en güzel melodisin.
+
+A
+
+Adını her düşündüğümde yeniden bahar olur içimde.
+
+Beş harf, sayısız duygu, tek bir sen.
+
+Animasyon sıralaması:
+
+B harfi altın renkli parçacıklarla belirecek.
+
+Ü harfi pembe ışıkla ortaya çıkacak.
+
+Ş harfinin çevresinde yıldızlar parlayacak.
+
+R harfi yumuşak bir geçişle gösterilecek.
+
+A harfi tamamlandığında küçük bir kalp oluşacak.
+
+Şiirin bütün satırları okunabilir biçimde ekranda kalacak.
+
+HTML yapısı:
+
+HTML
+<section id="scene-poem" class="scene" hidden>
+    <div class="poem-container">
+        <h2>İsminin Her Harfinde Sen</h2>
+
+        <div id="acrostic-poem"></div>
+
+        <p class="poem-ending">
+            Beş harf, sayısız duygu, tek bir sen.
+        </p>
+
+        <button data-next type="button">
+            Sana Bir Şey Daha Göstermek İstiyorum
+        </button>
+    </div>
+</section>
+
+İçerik dosyası:
+
+JavaScript
+export const poem = [
+    {
+        letter: "B",
+        text: "Bir ömre sığdırmak istediğim en güzel hikâyemsin."
+    },
+    {
+        letter: "Ü",
+        text: "Ümitlerimin en güzel yanı, yarınlarımın en özel düşüsün."
+    },
+    {
+        letter: "Ş",
+        text: "Şu dünyada kalbimin en huzurlu yerisin."
+    },
+    {
+        letter: "R",
+        text: "Ruhuma dokunan en güzel melodisin."
+    },
+    {
+        letter: "A",
+        text: "Adını her düşündüğümde yeniden bahar olur içimde."
+    }
+];
+
+Her şiir satırına farklı bir CSS animasyon gecikmesi atanacak.
+
+CSS
+.poem-line {
+    opacity: 0;
+    transform: translateY(15px);
+}
+
+.scene--active .poem-line {
+    animation: poemReveal 900ms ease forwards;
+    animation-delay: calc(var(--line-index) * 450ms);
+}
+
+@keyframes poemReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+13. Parçacıklardan oluşan kalp
+
+Bu sahne projenin teknik ve görsel açıdan en etkileyici bölümlerinden biri olacak.
+
+Ekranın her yerine dağılmış pembe, mor ve beyaz ışık parçacıkları yavaş yavaş hareket ederek büyük bir kalp oluşturacak.
+
+Code execution is disabled for this workspace.
+Kalbimin En Güzel Yeri Sensin
+Parçacıkları dağıt
+Parçacık yoğunluğu
+250
+650
+1200
+Matematiksel kalp algoritmasının etkileşimli ön izlemesi
+Matematiksel kalp denklemi
+
+Kalbin şekli hazır bir PNG dosyasıyla oluşturulmayacak. Matematiksel parametrik denklemler kullanılacak.
+
+x(t)=16sin
+3
+(t)
+y(t)=13cos(t)−5cos(2t)
+−2cos(3t)−cos(4t)
+
+Burada t değeri 0 ile 2π arasında değişecek.
+
+Bu denklemler sayesinde kalbin dış hatları oluşturulabilecek. İç bölgesinin doldurulması için her koordinat merkezi referans alan rastgele bir ölçek katsayısıyla küçültülecek.
+
+JavaScript
+export function heartPoint(t, scale = 1) {
+    const x = 16 * Math.pow(Math.sin(t), 3);
+
+    const y =
+        13 * Math.cos(t)
+        - 5 * Math.cos(2 * t)
+        - 2 * Math.cos(3 * t)
+        - Math.cos(4 * t);
+
+    return {
+        x: x * scale,
+        y: -y * scale
+    };
+}
+
+Parçacık hedeflerinin oluşturulması:
+
+JavaScript
+function createHeartTargets(
+    count,
+    centerX,
+    centerY,
+    scale
+) {
+    return Array.from({ length: count }, (_, index) => {
+        const angle = index / count * Math.PI * 2;
+
+        const fill = 0.15
+            + 0.85 * Math.sqrt(Math.random());
+
+        const point = heartPoint(angle, scale * fill);
+
+        return {
+            x: centerX + point.x,
+            y: centerY + point.y
+        };
+    });
+}
+
+Parçacık hareket algoritması:
+
+JavaScript
+class HeartParticle {
+    constructor(x, y, targetX, targetY) {
+        this.x = x;
+        this.y = y;
+
+        this.targetX = targetX;
+        this.targetY = targetY;
+
+        this.radius = 0.7 + Math.random() * 1.8;
+    }
+
+    update(deltaTime) {
+        const easing = 1 - Math.exp(-3 * deltaTime);
+
+        this.x +=
+            (this.targetX - this.x) * easing;
+
+        this.y +=
+            (this.targetY - this.y) * easing;
+    }
+
+    draw(ctx) {
+        ctx.beginPath();
+
+        ctx.arc(
+            this.x,
+            this.y,
+            this.radius,
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fillStyle = "#FFB7D5";
+        ctx.fill();
+    }
+}
+
+Parçacık yoğunluğu:
+
+Cihaz
+
+	
+
+Başlangıç parçacık sayısı
+
+
+
+
+Güçlü masaüstü
+
+	
+
+1.500
+
+
+
+
+Standart masaüstü
+
+	
+
+1.000
+
+
+
+
+Tablet
+
+	
+
+650
+
+
+
+
+Telefon
+
+	
+
+350
+
+
+
+
+Düşük performans modu
+
+	
+
+150–250
+
+Kalp tamamlandıktan sonra hafif bir kalp atışı animasyonu yapılacak. Kullanıcı kalbe dokunduğunda parçacıklar dağılacak ve yeniden birleşecek.
+
+Kalbin altında şu mesaj bulunacak:
+
+Ne kadar dağılsam da kalbimin bütün yolları yine sana çıkıyor, Büşra.
+
+14. Final sahnesi ve son sürpriz
+
+Final sahnesinde önceki bölümlerde kullanılan bütün görsel unsurlar bir araya gelecek.
+
+Laleler ekranın alt kısmında bulunacak.
+
+Kelebekler arka planda uçuşacak.
+
+Yıldızlar gökyüzünü süsleyecek.
+
+Altın renkli ateş böcekleri görünecek.
+
+Ortada yavaşça atan parçacık kalp bulunacak.
+
+Son mektup ya da mesaj ekrana gelecek.
+
+Final metni:
+
+Büşra'm,
+
+Sana bu küçük dünyayı hazırladım. Çünkü bazen içimdeki duyguları anlatmaya kelimeler yetmiyor.
+
+Her çiçeğine sevgimden bir parça, her yıldızına seninle ilgili güzel bir düşünce, her kelebeğine seninle yaşamak istediğim güzel anları bıraktım.
+
+Dilerim bu sayfaya her döndüğünde ne kadar kıymetli olduğunu hatırlarsın.
+
+İyi ki hayatımdasın, iyi ki seni tanımışım.
+
+Seni seviyorum.
+
+Finalde iki buton olacak:
+
+Hikâyemizi Yeniden Yaşa: Bütün sahneleri baştan başlatır.
+
+Sürprizimi Aç: Son gizli mesajı gösterir.
+
+Son sürprizde bir yıldız ışığının kalbe dönüşmesi ve şu yazının görünmesi planlanacak:
+
+Bu hikâyenin sonu yok. Çünkü seninle yazmak istediğim daha çok güzel sayfam var.
+
+Alt kısımda sade bir imza bulunacak:
+
+Sevgiyle hazırlandı — Ahmet'ten Büşra'ya ♡
+
+Final, zorunlu cevap verilmesini isteyen bir ekran olmayacak. Kullanıcının kendisini baskı altında hissetmesine neden olacak kaçan butonlar, zorlayıcı sorular veya manipülatif etkileşimler kullanılmayacak.
+
+C. TEKNİK MİMARİ VE YAZILIM GELİŞTİRME
+15. Proje dosya ve klasör mimarisi
+
+Proje herhangi bir framework kullanılmadan, modüler Vanilla JavaScript yapısında geliştirilecek.
+
+senin-icin-busra/
+│
+├── index.html
+├── README.md
+├── AGENTS.md
+├── LICENSE
+├── .gitignore
+├── .nojekyll
+│
+├── assets/
+│   │
+│   ├── images/
+│   │   ├── garden.webp
+│   │   ├── night-sky.webp
+│   │   └── paper-texture.webp
+│   │
+│   ├── svg/
+│   │   ├── tulip.svg
+│   │   ├── butterfly.svg
+│   │   ├── envelope.svg
+│   │   ├── heart.svg
+│   │   └── favicon.svg
+│   │
+│   ├── audio/
+│   │   ├── ambient.mp3
+│   │   ├── chime.mp3
+│   │   └── README.md
+│   │
+│   └── fonts/
+│       ├── heading.woff2
+│       ├── body.woff2
+│       ├── handwriting.woff2
+│       └── LICENSES.md
+│
+├── css/
+│   ├── variables.css
+│   ├── reset.css
+│   ├── base.css
+│   ├── layout.css
+│   ├── components.css
+│   ├── animations.css
+│   ├── scenes.css
+│   ├── responsive.css
+│   └── accessibility.css
+│
+├── js/
+│   ├── app.js
+│   ├── config.js
+│   │
+│   ├── data/
+│   │   └── content.js
+│   │
+│   ├── core/
+│   │   ├── scene-manager.js
+│   │   ├── state-manager.js
+│   │   ├── audio-manager.js
+│   │   ├── animation-engine.js
+│   │   ├── performance-manager.js
+│   │   └── storage.js
+│   │
+│   ├── scenes/
+│   │   ├── intro.js
+│   │   ├── letter.js
+│   │   ├── garden.js
+│   │   ├── stars.js
+│   │   ├── poem.js
+│   │   ├── heart.js
+│   │   └── finale.js
+│   │
+│   ├── effects/
+│   │   ├── starfield.js
+│   │   ├── butterflies.js
+│   │   ├── fireflies.js
+│   │   ├── particles.js
+│   │   └── typewriter.js
+│   │
+│   └── utils/
+│       ├── dom.js
+│       ├── math.js
+│       ├── device.js
+│       └── accessibility.js
+│
+├── tests/
+│   ├── acceptance-tests.md
+│   ├── manual-checklist.md
+│   ├── math.test.js
+│   └── state.test.js
+│
+└── docs/
+    ├── DESIGN.md
+    ├── DEVELOPMENT.md
+    └── DEPLOYMENT.md
+Dosyaların sorumlulukları
+
+Dosya
+
+	
+
+Görevi
+
+
+
+
+index.html
+
+	
+
+Sahne yapıları ve temel HTML
+
+
+
+
+app.js
+
+	
+
+Uygulamanın başlatılması
+
+
+
+
+config.js
+
+	
+
+Performans ve animasyon ayarları
+
+
+
+
+content.js
+
+	
+
+Mektuplar, şiirler, çiçek ve yıldız mesajları
+
+
+
+
+scene-manager.js
+
+	
+
+Sahneler arası geçiş
+
+
+
+
+state-manager.js
+
+	
+
+Uygulama durumunun yönetilmesi
+
+
+
+
+audio-manager.js
+
+	
+
+Müzik ve ses efektleri
+
+
+
+
+animation-engine.js
+
+	
+
+Animasyon döngüleri ve zamanlama
+
+
+
+
+performance-manager.js
+
+	
+
+Cihaz performansına uyum
+
+
+
+
+storage.js
+
+	
+
+Yerel ayarların kaydedilmesi
+
+
+
+
+effects/
+
+	
+
+Yeniden kullanılabilir görsel efektler
+
+
+
+
+scenes/
+
+	
+
+Sahneye özel davranışlar
+
+
+
+
+AGENTS.md
+
+	
+
+Codex geliştirme kuralları
+
+Görsel ve ses dosyaları temin edilmeden oluşturulmuş gibi davranılmayacak. Eksik dekoratif görseller için SVG/CSS tabanlı alternatifler bulunacak.
+
+CDN bağımlılıkları, büyük JavaScript framework'leri ve gereksiz paketler kullanılmayacak.
+
+16. Temel HTML mimarisi
+
+index.html dosyası bütün uygulamanın ana giriş noktası olacak.
+
+Her sahne bir section elementi içerisinde bulunacak. Aktif olmayan sahneler hidden niteliği ile gizlenecek.
+
+Temel başlangıç kodu:
+
+HTML
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta name="theme-color" content="#080611">
+
+    <meta
+        name="description"
+        content="Büşra için hazırlanmış romantik bir dijital hikâye."
+    >
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Senin İçin, Büşra ♡</title>
+
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="./assets/svg/favicon.svg"
+    >
+
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/animations.css">
+    <link rel="stylesheet" href="./css/scenes.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accessibility.css">
+</head>
+
+<body>
+
+    <canvas
+        id="ambient-canvas"
+        aria-hidden="true"
+    ></canvas>
+
+    <header class="experience-controls">
+
+        <button
+            id="audio-toggle"
+            type="button"
+            aria-label="Sesi aç"
+            aria-pressed="false"
+        >
+            ♫
+        </button>
+
+        <button
+            id="motion-toggle"
+            type="button"
+            aria-label="Animasyonları azalt"
+            aria-pressed="false"
+        >
+            ✦
+        </button>
+
+    </header>
+
+    <main id="app">
+
+        <section
+            id="scene-intro"
+            class="scene scene--active"
+        >
+            <h1>Senin İçin, Büşra</h1>
+
+            <p>Sadece sana ait bir hikâye...</p>
+
+            <button id="start-experience" type="button">
+                Hikâyemize Başla
+            </button>
+        </section>
+
+        <section id="scene-letter" class="scene" hidden>
+            <h2>Senin İçin Bir Mektup</h2>
+            <div id="letter-container"></div>
+            <button data-next type="button">
+                Devam Et
+            </button>
+        </section>
+
+        <section id="scene-garden" class="scene" hidden>
+            <h2>Büşra'nın Bahçesi</h2>
+            <div id="garden-container"></div>
+            <button data-next type="button">
+                Gökyüzüne Bak
+            </button>
+        </section>
+
+        <section id="scene-stars" class="scene" hidden>
+            <h2>Bizim Gökyüzümüz</h2>
+            <div id="star-container"></div>
+            <button data-next type="button">
+                Devam Et
+            </button>
+        </section>
+
+        <section id="scene-poem" class="scene" hidden>
+            <h2>İsminin Her Harfinde Sen</h2>
+            <div id="acrostic-poem"></div>
+            <button data-next type="button">
+                Son Bir Sürpriz
+            </button>
+        </section>
+
+        <section id="scene-heart" class="scene" hidden>
+            <h2>Kalbimin En Güzel Yeri</h2>
+
+            <canvas
+                id="heart-canvas"
+                aria-hidden="true"
+            ></canvas>
+
+            <button data-next type="button">
+                Devam Et
+            </button>
+        </section>
+
+        <section id="scene-finale" class="scene" hidden>
+            <h2>İyi ki Varsın, Büşra</h2>
+            <div id="final-message"></div>
+
+            <button id="restart-experience" type="button">
+                Hikâyemizi Yeniden Yaşa
+            </button>
+        </section>
+
+    </main>
+
+    <nav
+        id="scene-navigation"
+        aria-label="Hikâye kontrolleri"
+        hidden
+    >
+        <button id="previous-scene" type="button">
+            Önceki
+        </button>
+
+        <progress
+            id="experience-progress"
+            value="1"
+            max="7"
+            aria-label="Hikâye ilerlemesi"
+        ></progress>
+    </nav>
+
+    <div
+        id="announcements"
+        class="sr-only"
+        aria-live="polite"
+    ></div>
+
+    <noscript>
+        Bu özel hikâyeyi deneyimlemek için
+        JavaScript'i etkinleştirmen gerekiyor.
+        İyi ki varsın, Büşra.
+    </noscript>
+
+    <script type="module" src="./js/app.js"></script>
+
+</body>
+</html>
+
+Bu kod başlangıç iskeletidir. Codex bütün sahnelerin gerçek içeriklerini, erişilebilirlik özelliklerini ve etkileşimlerini bu yapının üzerine yerleştirecek.
+
+hidden niteliğinin CSS tarafından yanlışlıkla geçersiz kılınmasını engellemek için şu kural eklenecek:
+
+CSS
+[hidden] {
+    display: none !important;
+}
+17. JavaScript durum yönetimi ve sahne geçiş algoritması
+
+Uygulama bir SPA mantığında çalışacak. Ancak React, Vue veya Angular kullanılmayacak.
+
+Sahne geçişlerinin tamamı merkezi bir SceneManager sınıfı tarafından kontrol edilecek.
+
+Uygulama durumları:
+
+JavaScript
+export const state = {
+    currentScene: 0,
+
+    letterOpened: false,
+
+    discoveredFlowers: new Set(),
+    discoveredStars: new Set(),
+
+    soundEnabled: false,
+    reducedMotion: false,
+
+    heartFormed: false,
+    finalSurpriseOpened: false,
+
+    completed: false
+};
+
+Sahne yöneticisi örneği:
+
+JavaScript
+export class SceneManager {
+    constructor(scenes, modules = {}, options = {}) {
+        this.scenes = [...scenes];
+        this.modules = modules;
+
+        this.currentIndex = 0;
+        this.isTransitioning = false;
+
+        this.reducedMotion =
+            options.reducedMotion ?? false;
+    }
+
+    async goTo(index) {
+        if (this.isTransitioning) return;
+
+        if (
+            !Number.isInteger(index)
+            || index < 0
+            || index >= this.scenes.length
+        ) {
+            return;
+        }
+
+        if (index === this.currentIndex) return;
+
+        this.isTransitioning = true;
+
+        const current = this.scenes[this.currentIndex];
+        const next = this.scenes[index];
+
+        try {
+            await this.modules[current.id]?.exit?.();
+
+            if (!this.reducedMotion) {
+                const animation = current.animate(
+                    [
+                        { opacity: 1 },
+                        { opacity: 0 }
+                    ],
+                    {
+                        duration: 350,
+                        easing: "ease-in-out"
+                    }
+                );
+
+                await animation.finished;
+            }
+
+            current.hidden = true;
+            current.classList.remove("scene--active");
+
+            next.hidden = false;
+            next.classList.add("scene--active");
+
+            this.currentIndex = index;
+
+            if (!this.reducedMotion) {
+                const animation = next.animate(
+                    [
+                        { opacity: 0 },
+                        { opacity: 1 }
+                    ],
+                    {
+                        duration: 550,
+                        easing: "ease-out"
+                    }
+                );
+
+                await animation.finished;
+            }
+
+            await this.modules[next.id]?.enter?.();
+
+            const heading = next.querySelector("h1, h2");
+
+            if (heading) {
+                heading.tabIndex = -1;
+                heading.focus({ preventScroll: true });
+            }
+
+            this.updateProgress();
+
+        } finally {
+            this.isTransitioning = false;
+        }
+    }
+
+    next() {
+        return this.goTo(this.currentIndex + 1);
+    }
+
+    previous() {
+        return this.goTo(this.currentIndex - 1);
+    }
+
+    updateProgress() {
+        const progress = document.getElementById(
+            "experience-progress"
+        );
+
+        if (progress) {
+            progress.value = this.currentIndex + 1;
+            progress.max = this.scenes.length;
+        }
+    }
+}
+
+Codex üretim sürümünde hata kurtarma mekanizmasını da tamamlayacak. Bir sahne başlatılamazsa uygulamanın tamamı kilitlenmeyecek. Geçiş kilidi her koşulda kaldırılacak.
+
+Sahne yaşam döngüsü
+
+Her sahne modülünde mümkün olduğunca aynı arayüz bulunacak:
+
+JavaScript
+export function init() {
+    // DOM bileşenlerini oluştur.
+    // Kalıcı olay dinleyicilerini bağla.
+}
+
+export function enter() {
+    // Sahne açıldığında animasyonu başlat.
+}
+
+export function exit() {
+    // Sahne kapanırken animasyonu durdur.
+}
+
+export function reset() {
+    // Sahneye ait keşifleri sıfırla.
+}
+
+init() aynı sahne için yalnızca bir defa çalıştırılacak. Böylece sahneler arasında gidip gelindiğinde event listener çoğalması yaşanmayacak.
+
+18. Merkezi animasyon motoru ve JavaScript algoritmaları
+
+Bütün animasyonlar ayrı ayrı kontrolsüz setInterval çağrılarıyla çalıştırılmayacak.
+
+Sürekli hareket gerektiren animasyonlarda requestAnimationFrame kullanılacak.
+
+Merkezi animasyon motoru:
+
+JavaScript
+export class AnimationEngine {
+    constructor() {
+        this.callbacks = new Set();
+
+        this.running = false;
+        this.frameId = null;
+        this.lastTime = null;
+
+        this.loop = this.loop.bind(this);
+    }
+
+    add(callback) {
+        this.callbacks.add(callback);
+
+        return () => {
+            this.callbacks.delete(callback);
+        };
+    }
+
+    start() {
+        if (this.running) return;
+
+        this.running = true;
+        this.lastTime = null;
+
+        this.frameId = requestAnimationFrame(this.loop);
+    }
+
+    loop(timestamp) {
+        if (!this.running) return;
+
+        if (this.lastTime === null) {
+            this.lastTime = timestamp;
+        }
+
+        const deltaTime = Math.min(
+            (timestamp - this.lastTime) / 1000,
+            0.05
+        );
+
+        this.lastTime = timestamp;
+
+        const elapsed = timestamp / 1000;
+
+        for (const callback of this.callbacks) {
+            callback(deltaTime, elapsed);
+        }
+
+        if (this.running) {
+            this.frameId = requestAnimationFrame(this.loop);
+        }
+    }
+
+    stop() {
+        this.running = false;
+
+        if (this.frameId !== null) {
+            cancelAnimationFrame(this.frameId);
+        }
+
+        this.frameId = null;
+        this.lastTime = null;
+    }
+
+    clear() {
+        this.callbacks.clear();
+    }
+}
+
+Bir efektin motora eklenmesi:
+
+JavaScript
+const unsubscribe = engine.add((dt, time) => {
+    ctx.clearRect(0, 0, width, height);
+
+    for (const firefly of fireflies) {
+        firefly.update(time, dt, width, height);
+        firefly.draw(ctx, time);
+    }
+});
+
+// Sahne kapanırken:
+unsubscribe();
+Projede kullanılacak algoritmalar
+
+Algoritma veya teknik
+
+	
+
+Kullanılacağı bölüm
+
+
+
+
+State machine
+
+	
+
+Sahne yönetimi
+
+
+
+
+Parametrik eğriler
+
+	
+
+Kalp şekli
+
+
+
+
+Exponential easing
+
+	
+
+Parçacık hareketleri
+
+
+
+
+Sinüs ve kosinüs
+
+	
+
+Kelebek ve çiçek hareketleri
+
+
+
+
+Random sampling
+
+	
+
+Yıldız ve ateş böceği dağılımı
+
+
+
+
+Set veri yapısı
+
+	
+
+Keşif kontrolü
+
+
+
+
+Delta time
+
+	
+
+FPS bağımsız animasyon
+
+
+
+
+Event delegation
+
+	
+
+Çiçek ve yıldız etkileşimleri
+
+
+
+
+Lazy initialization
+
+	
+
+Sahne kaynaklarının hazırlanması
+
+
+
+
+Debounce
+
+	
+
+Ekran boyutu değişiklikleri
+
+
+
+
+Object pooling
+
+	
+
+Geçici ışık parçacıkları
+
+
+
+
+Feature detection
+
+	
+
+Tarayıcı uyumluluğu
+
+Yüksek çözünürlüklü ekranlarda Canvas bulanıklığını önlemek için:
+
+JavaScript
+export function resizeCanvas(canvas) {
+    const rect = canvas.getBoundingClientRect();
+
+    const dpr = Math.min(
+        window.devicePixelRatio || 1,
+        2
+    );
+
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
+
+    const ctx = canvas.getContext("2d");
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    return {
+        ctx,
+        width: rect.width,
+        height: rect.height,
+        dpr
+    };
+}
+
+Parçacık konumları Canvas'ın CSS piksel boyutları üzerinden hesaplanacak.
+
+Sekme arka plana alındığında:
+
+JavaScript
+document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+        engine.stop();
+    } else {
+        engine.start();
+    }
+});
+
+Codex bu sistemi kullanıcının hareket tercihini ve aktif sahneyi dikkate alacak şekilde genişletecek.
+
+19. Ses sistemi ve romantik müzik
+
+Ses sistemi deneyimi tamamlayacak fakat hiçbir şekilde zorunlu olmayacak.
+
+Kullanılabilecek ses türleri:
+
+Hafif piyano veya özgün ambient müzik.
+
+Yıldız keşfinde kısa çan sesi.
+
+Mektup açıldığında hafif kâğıt sesi.
+
+Çiçek keşfinde yumuşak bir ses efekti.
+
+Finalde çok hafif kalp atışı efekti.
+
+Müzik kendiliğinden yüksek sesle başlamayacak. Tarayıcıların otomatik oynatma kısıtlamalarına uyulacak.
+
+İlk girişte kullanıcıya iki seçenek sunulabilir: Müzikle Başla veya Sessiz Başla.
+
+Arka plan müziği için başlangıç ses düzeyi 0.20, efektler için 0.15–0.30 aralığı olacak.
+
+JavaScript
+export class AudioManager {
+    constructor(src) {
+        this.music = new Audio(src);
+
+        this.music.loop = true;
+        this.music.volume = 0.2;
+        this.music.preload = "none";
+
+        this.enabled = false;
+    }
+
+    async enable() {
+        try {
+            await this.music.play();
+
+            this.enabled = true;
+
+            return true;
+
+        } catch (error) {
+            this.enabled = false;
+
+            console.warn(
+                "Müzik başlatılamadı:",
+                error
+            );
+
+            return false;
+        }
+    }
+
+    disable() {
+        this.music.pause();
+        this.enabled = false;
+    }
+
+    async toggle() {
+        if (this.enabled) {
+            this.disable();
+            return false;
+        }
+
+        return this.enable();
+    }
+
+    setVolume(volume) {
+        this.music.volume = Math.max(
+            0,
+            Math.min(1, volume)
+        );
+    }
+}
+
+Dosya adresi:
+
+JavaScript
+const musicUrl = new URL(
+    "../../assets/audio/ambient.mp3",
+    import.meta.url
+);
+
+Yukarıdaki göreli yol js/core/audio-manager.js konumu esas alınarak verilmiştir.
+
+Ses dosyaları telif hakkına uygun olacak. Lisanslı veya özgün bir müzik sağlanmadığında Codex izinsiz biçimde internetten popüler şarkıları indirmeyecek. Ses sistemi kapalı olarak çalışmaya devam edecek.
+
+Müzik dosyası bulunamazsa veya tarayıcı oynatmayı reddederse bütün diğer sahneler sorunsuz çalışacak.
+
+20. İçerik yönetimi ve kişiselleştirme
+
+Projedeki bütün romantik yazılar tek bir dosyadan değiştirilebilecek.
+
+js/data/content.js
+
+JavaScript
+export const CONTENT = {
+    project: {
+        name: "Senin İçin, Büşra",
+        recipient: "Büşra",
+        sender: "Ahmet",
+        language: "tr"
+    },
+
+    intro: {
+        eyebrow: "Sadece sana ait bir hikâye",
+
+        title: "Senin İçin, Büşra",
+
+        description:
+            "Bazı insanlar hayatımıza gelir, "
+            + "bazıları ise hayatımızın anlamı olur.",
+
+        button: "Hikâyemize Başla"
+    },
+
+    letter: {
+        greeting: "Sevgili Büşra'm,",
+
+        paragraphs: [
+            "Hayatıma girdiğin günden beri "
+            + "sıradan anların bile ne kadar güzel "
+            + "olabileceğini öğrendim.",
+
+            "Bu küçük dünyayı sana olan sevgimi "
+            + "biraz olsun anlatabilmek için hazırladım.",
+
+            "Çünkü bazı duygular yalnızca "
+            + "kelimelere sığmıyor.",
+
+            "İyi ki varsın, iyi ki hayatımdasın."
+        ],
+
+        signature: "Seni seven, Ahmet"
+    },
+
+    flowers: [
+        {
+            id: "flower-01",
+            color: "pink",
+            message:
+                "Gülüşün, en karanlık günümü bile aydınlatıyor."
+        },
+        {
+            id: "flower-02",
+            color: "white",
+            message:
+                "Yanında olduğumda dünya biraz daha güzel."
+        },
+        {
+            id: "flower-03",
+            color: "yellow",
+            message: "İyi ki yollarımız kesişmiş."
+        },
+        {
+            id: "flower-04",
+            color: "lavender",
+            message:
+                "Seninle geçen her an benim için kıymetli."
+        },
+        {
+            id: "flower-05",
+            color: "pink",
+            message: "Gözlerinde huzuru buluyorum."
+        },
+        {
+            id: "flower-06",
+            color: "white",
+            message: "En güzel tesadüfüm sensin."
+        },
+        {
+            id: "flower-07",
+            color: "yellow",
+            message:
+                "Seni her geçen gün daha çok seviyorum."
+        },
+        {
+            id: "flower-08",
+            color: "lavender",
+            message:
+                "Dilerim bütün baharlarım seninle geçsin."
+        },
+        {
+            id: "flower-09",
+            color: "pink",
+            message:
+                "Bu bahçenin en güzel çiçeği sensin."
+        }
+    ],
+
+    stars: [
+        {
+            id: "star-01",
+            x: 50,
+            y: 35,
+            title: "Gülüşün",
+            message:
+                "Gülüşün bütün yıldızlardan daha güzel."
+        },
+        {
+            id: "star-02",
+            x: 22,
+            y: 16,
+            title: "Huzur",
+            message:
+                "Senin yanında huzuru buluyorum."
+        },
+        {
+            id: "star-03",
+            x: 78,
+            y: 16,
+            title: "Umut",
+            message:
+                "Yarınları seninle düşünmek güzel."
+        },
+        {
+            id: "star-04",
+            x: 9,
+            y: 38,
+            title: "Mutluluk",
+            message:
+                "Seninle her gün biraz daha güzel."
+        },
+        {
+            id: "star-05",
+            x: 91,
+            y: 38,
+            title: "Özlem",
+            message:
+                "Aklımın en güzel yerindesin."
+        },
+        {
+            id: "star-06",
+            x: 25,
+            y: 65,
+            title: "Güven",
+            message:
+                "Sevgimizi güvenle büyütmek istiyorum."
+        },
+        {
+            id: "star-07",
+            x: 75,
+            y: 65,
+            title: "İyi ki",
+            message: "İyi ki hayatımdasın."
+        },
+        {
+            id: "star-08",
+            x: 50,
+            y: 90,
+            title: "Sonsuzluk",
+            message:
+                "Daha birlikte yaşayacağımız "
+                + "çok güzel anımız olsun."
+        }
+    ],
+
+    poem: [
+        {
+            letter: "B",
+            text:
+                "Bir ömre sığdırmak istediğim "
+                + "en güzel hikâyemsin."
+        },
+        {
+            letter: "Ü",
+            text:
+                "Ümitlerimin en güzel yanı, "
+                + "yarınlarımın en özel düşüsün."
+        },
+        {
+            letter: "Ş",
+            text:
+                "Şu dünyada kalbimin "
+                + "en huzurlu yerisin."
+        },
+        {
+            letter: "R",
+            text:
+                "Ruhuma dokunan "
+                + "en güzel melodisin."
+        },
+        {
+            letter: "A",
+            text:
+                "Adını her düşündüğümde "
+                + "yeniden bahar olur içimde."
+        }
+    ],
+
+    heart: {
+        title: "Kalbimin En Güzel Yeri Sensin",
+
+        message:
+            "Ne kadar dağılsam da kalbimin "
+            + "bütün yolları yine sana çıkıyor, Büşra."
+    },
+
+    finale: {
+        title: "İyi ki Varsın, Büşra",
+
+        paragraphs: [
+            "Sana bu küçük dünyayı hazırladım.",
+
+            "Çünkü bazen içimdeki duyguları "
+            + "anlatmaya kelimeler yetmiyor.",
+
+            "Dilerim bu sayfaya her döndüğünde "
+            + "ne kadar kıymetli olduğunu hatırlarsın.",
+
+            "İyi ki hayatımdasın, "
+            + "iyi ki seni tanımışım.",
+
+            "Seni seviyorum."
+        ],
+
+        surprise:
+            "Bu hikâyenin sonu yok. "
+            + "Çünkü seninle yazmak istediğim "
+            + "daha çok güzel sayfam var.",
+
+        signature:
+            "Sevgiyle hazırlandı — Ahmet'ten Büşra'ya ♡"
+    }
+};
+
+Bütün sahneler bu dosyadan içerik alacak. Böylece mektup veya şiir değiştirilirken animasyon kodlarına dokunmak gerekmeyecek.
+
+İlişkinin başlangıç tarihi, ortak fotoğraflar veya özel anılar gibi henüz verilmemiş bilgiler uydurulmayacak. Bunlar daha sonra isteğe bağlı olarak eklenebilir.
+
+D. MOBİL UYUMLULUK, GÜVENLİK VE KALİTE
+21. Mobil optimizasyon ve responsive tasarım
+
+Projenin öncelikli hedefi mobil cihazlar olacak. Büşra bağlantıyı büyük ihtimalle telefonundan açabileceği için masaüstünde güzel görünmesi tek başına yeterli değil.
+
+SANA AİT BİR HİKÂYE
+Senin İçin, Büşra
+
+Bazı insanlar hayatımızın anlamı olur.
+
+Hikâyemize Başla
+
+Mobil karşılama
+Büşra'nın Bahçesi
+Her çiçekte bir mesaj saklı.
+
+En güzel tesadüfüm sensin.
+
+3/9 çiçek keşfedildi
+Mobil lale bahçesi
+Responsive ekran aralıkları
+
+Ekran genişliği
+
+	
+
+Tasarım
+
+
+
+
+320–479 px
+
+	
+
+Küçük telefon
+
+
+
+
+480–767 px
+
+	
+
+Büyük telefon
+
+
+
+
+768–1023 px
+
+	
+
+Tablet
+
+
+
+
+1024–1439 px
+
+	
+
+Dizüstü bilgisayar
+
+
+
+
+1440 px ve üzeri
+
+	
+
+Büyük ekran
+
+Mobil cihazlarda:
+
+Yatay kaydırma oluşmayacak.
+
+Butonlar en az 44 × 44 CSS piksel olacak.
+
+Metinler yakınlaştırmaya gerek kalmadan okunabilecek.
+
+Parmakla dokunmak, fareyle tıklamak kadar kolay olacak.
+
+Hover ile açılan önemli içerik bulunmayacak.
+
+Ekran döndürüldüğünde sahneler bozulmayacak.
+
+Telefonun çentik ve güvenli alanları dikkate alınacak.
+
+Uzun mektup metinleri kesilmeyecek.
+
+Düşük güçlü telefonlarda parçacık sayıları azaltılacak.
+
+CSS örneği:
+
+CSS
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    overflow-x: hidden;
+}
+
+.scene {
+    position: relative;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 24px 100px;
+}
+
+.scene-content {
+    width: min(100%, 900px);
+}
+
+button {
+    min-height: 44px;
+    min-width: 44px;
+
+    touch-action: manipulation;
+}
+
+.experience-controls {
+    position: fixed;
+
+    top: max(16px, env(safe-area-inset-top));
+    right: max(16px, env(safe-area-inset-right));
+
+    z-index: 100;
+}
+
+@media (max-width: 767px) {
+    .scene {
+        padding: 80px 18px 100px;
+    }
+
+    .scene h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+    }
+
+    .scene h2 {
+        font-size: clamp(1.5rem, 6vw, 2.5rem);
+    }
+
+    .letter-paper {
+        width: 100%;
+    }
+}
+
+@media (max-width: 360px) {
+    .scene {
+        padding-inline: 12px;
+    }
+}
+
+@media (orientation: landscape)
+    and (max-height: 500px) {
+
+    .scene {
+        justify-content: flex-start;
+    }
+}
+
+Erişilebilirlik için kullanıcı tarafından yapılan yakınlaştırma engellenmeyecek. user-scalable=no veya maximum-scale=1 kullanılmayacak.
+
+22. Performans optimizasyonu
+
+Projenin görsel olarak zengin olması, telefonun kasması veya aşırı ısınması anlamına gelmemeli.
+
+Performans optimizasyonu geliştirme tamamlandıktan sonra yapılan ek bir işlem değil, mimarinin başından itibaren dikkate alınacak bir gereksinim olacak.
+
+Performans bütçesi
+Geliştirme hedefleri; ölçülmüş proje sonuçları değildir.
+
+Lighthouse performans
+
+90+
+
+Erişilebilirlik
+
+95+
+
+İyi uygulamalar
+
+95+
+
+İlk yükleme hedefi
+≤ 1 MB
+Masaüstü animasyon hedefi
+60 FPS
+LCP hedefi
+≤ 2,5 sn
+CLS hedefi
+≤ 0,1
+Optimizasyon gereksinimleri
+
+Kaynak
+
+	
+
+Uygulanacak yöntem
+
+
+
+
+Görseller
+
+	
+
+WebP, SVG ve uygun boyutlandırma
+
+
+
+
+Fontlar
+
+	
+
+WOFF2, yerel barındırma
+
+
+
+
+JavaScript
+
+	
+
+ES Modules, sahne bazlı yükleme
+
+
+
+
+Animasyon
+
+	
+
+Canvas ve CSS transform
+
+
+
+
+DOM
+
+	
+
+Gereksiz elementlerden kaçınma
+
+
+
+
+Müzik
+
+	
+
+Kullanıcı talebine kadar yüklememe
+
+
+
+
+Canvas
+
+	
+
+DPR değerini sınırlandırma
+
+
+
+
+Parçacıklar
+
+	
+
+Dinamik yoğunluk kontrolü
+
+
+
+
+Bellek
+
+	
+
+Sahne çıkışında kaynak temizliği
+
+
+
+
+Arka plan sekmeleri
+
+	
+
+Animasyonları durdurma
+
+Sahneye özel JavaScript dosyaları gerektiğinde dinamik olarak yüklenebilir:
+
+JavaScript
+const sceneLoaders = {
+    letter: () => import("./scenes/letter.js"),
+
+    garden: () => import("./scenes/garden.js"),
+
+    stars: () => import("./scenes/stars.js"),
+
+    poem: () => import("./scenes/poem.js"),
+
+    heart: () => import("./scenes/heart.js"),
+
+    finale: () => import("./scenes/finale.js")
+};
+
+Codex, modülleri ilk kullanımda yükleyip tekrar kullanılabilmeleri için önbellekte tutacak.
+
+Dinamik performans yöneticisi
+JavaScript
+export function getPerformanceProfile() {
+    const smallScreen = window.matchMedia(
+        "(max-width: 767px)"
+    ).matches;
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    const lowMemory =
+        typeof navigator.deviceMemory === "number"
+        && navigator.deviceMemory <= 4;
+
+    const lowPowerHint =
+        smallScreen || lowMemory;
+
+    if (reducedMotion) {
+        return {
+            butterflies: 0,
+            fireflies: 0,
+            heartParticles: 150,
+            ambientAnimation: false
+        };
+    }
+
+    if (lowPowerHint) {
+        return {
+            butterflies: 3,
+            fireflies: 20,
+            heartParticles: 350,
+            ambientAnimation: true
+        };
+    }
+
+    return {
+        butterflies: 8,
+        fireflies: 60,
+        heartParticles: 1000,
+        ambientAnimation: true
+    };
+}
+
+Bu sınıflandırma yalnızca başlangıç tahmini olarak kullanılacak. Ekran boyutu veya bellek miktarı cihazın gerçek animasyon performansını kesin olarak belirlemez.
+
+Üretim sürümünde ortalama kare süreleri de izlenecek. Sürekli düşük FPS gözlemlenirse parçacık sayısı azaltılacak. Bu ayarlamalar çok sık yapılmayacak; ani kalite değişimlerinden kaçınılacak.
+
+23. Güvenlik, gizlilik ve yerel depolama
+
+Backend ve veritabanı olmadığı için saldırı yüzeyi sınırlı olacak. Ancak frontend tabanlı bir proje olması güvenlik tedbirlerinin gereksiz olduğu anlamına gelmez.
+
+Özellikle kişisel içeriklerin gizliliğine dikkat edilecek.
+
+Güvenlik gereksinimleri
+
+Kullanıcıdan kişisel bilgi toplanmayacak.
+
+IP adresi kaydeden özel bir sistem oluşturulmayacak.
+
+Konum, kamera veya mikrofon izni istenmeyecek.
+
+Analitik ve ziyaretçi takip kodları kullanılmayacak.
+
+Harici reklam veya takip scriptleri eklenmeyecek.
+
+API anahtarı, parola veya token kaynak kodunda bulunmayacak.
+
+eval() veya new Function() kullanılmayacak.
+
+Metinler mümkün olduğunca textContent ile yerleştirilecek.
+
+URL parametrelerinden gelen içerikler kontrolsüz olarak HTML'e aktarılmayacak.
+
+Harici CDN ve script bağımlılıkları kullanılmayacak.
+
+HTTPS üzerinden yayın yapılacak.
+
+Kişisel fotoğraflar kullanılacaksa yayınlanmadan önce izin ve gizlilik durumu değerlendirilecek.
+
+Güvenli DOM yerleştirme örneği:
+
+JavaScript
+const paragraph = document.createElement("p");
+
+paragraph.textContent = CONTENT.intro.description;
+
+container.append(paragraph);
+
+Kaçınılması gereken yöntem:
+
+JavaScript
+// Güvenilmeyen içerikler için kullanılmamalı.
+
+container.innerHTML = userControlledContent;
+Content Security Policy
+
+GitHub Pages üzerinde özel HTTP yanıt başlıklarını doğrudan yönetme imkânı sınırlı olduğu için uygun CSP kuralları HTML içindeki meta etiketiyle uygulanabilir.
+
+Başlangıç politikası:
+
+HTML
+<meta
+    http-equiv="Content-Security-Policy"
+    content="
+        default-src 'self';
+        script-src 'self';
+        style-src 'self';
+        img-src 'self' data:;
+        font-src 'self';
+        media-src 'self';
+        connect-src 'self';
+        object-src 'none';
+        base-uri 'none';
+        form-action 'none';
+    "
+>
+
+Codex, bu politikanın gerçek uygulama tarafından kullanılan dinamik stiller ve kaynaklarla uyumunu test edecek.
+
+Meta CSP'nin HTTP başlığı üzerinden uygulanabilen bütün güvenlik özelliklerini sağlamadığı unutulmayacak.
+
+LocalStorage kullanımı
+
+Veritabanı kullanılmayacak. Sadece kullanıcının isteğe bağlı tercihlerini hatırlamak için localStorage kullanılabilir.
+
+Saklanabilecek veriler ses tercihi, azaltılmış hareket tercihi ve isteğe bağlı hikâye ilerlemesinden ibaret olacak.
+
+JavaScript
+const STORAGE_KEY = "busra-experience-v1";
+
+export function savePreferences(preferences) {
+    try {
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify({
+                soundEnabled:
+                    preferences.soundEnabled === true,
+
+                reducedMotion:
+                    preferences.reducedMotion === true
+            })
+        );
+
+        return true;
+
+    } catch {
+        return false;
+    }
+}
+
+export function loadPreferences() {
+    const defaults = {
+        soundEnabled: false,
+        reducedMotion: false
+    };
+
+    try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+
+        if (!raw) return defaults;
+
+        const data = JSON.parse(raw);
+
+        return {
+            soundEnabled: data.soundEnabled === true,
+            reducedMotion: data.reducedMotion === true
+        };
+
+    } catch {
+        return defaults;
+    }
+}
+
+export function clearPreferences() {
+    try {
+        localStorage.removeItem(STORAGE_KEY);
+    } catch {
+        // Depolama kullanılamıyorsa uygulama devam eder.
+    }
+}
+
+LocalStorage kapalı olduğunda veya hata verdiğinde site çalışmaya devam edecek.
+
+Önemli gizlilik konusu: GitHub Pages üzerinde yayınlanan statik site gerçek anlamda yalnızca Büşra'nın erişebileceği özel bir site olmayacaktır. Bağlantıyı veya kaynak kodunu görebilen kişiler içeriklere erişebilir.
+
+noindex etiketi arama motorlarının indekslemesini önlemeye yardımcı olur ancak erişim kontrolü sağlamaz. JavaScript ile yapılan basit parola ekranı da gerçek güvenlik sağlamaz. Bu nedenle yayınlanması istenmeyen hassas bilgiler kaynak koduna konulmayacak.
+
+24. Erişilebilirlik, tarayıcı uyumluluğu ve hata yönetimi
+
+Proje sadece güçlü bilgisayarlarda veya tek bir tarayıcıda çalışan görsel bir demo olmayacak.
+
+Hedef tarayıcılar:
+
+Tarayıcı
+
+	
+
+Hedef
+
+
+
+
+Google Chrome
+
+	
+
+Masaüstü ve Android
+
+
+
+
+Microsoft Edge
+
+	
+
+Masaüstü
+
+
+
+
+Mozilla Firefox
+
+	
+
+Masaüstü ve mobil
+
+
+
+
+Safari
+
+	
+
+macOS ve iPhone
+
+
+
+
+Samsung Internet
+
+	
+
+Android
+
+Özellikle iPhone Safari üzerinde ses oynatma, Canvas performansı, ekran yüksekliği, güvenli alanlar ve dokunmatik kontroller test edilecek.
+
+Erişilebilirlik kuralları
+
+Bütün interaktif nesneler klavye ile erişilebilir olacak. Çiçekler ve yıldızlar yalnızca Canvas üzerinde tıklama koordinatlarıyla yönetilmeyecek; gerçek HTML butonları veya eşdeğer erişilebilir kontroller oluşturulacak.
+
+CSS
+:focus-visible {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 5px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+    border: 0;
+}
+
+Azaltılmış hareket desteği:
+
+CSS
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+
+    .ambient-canvas {
+        display: none;
+    }
+}
+
+CSS kurallarının JavaScript tarafından çalışan Canvas animasyonlarını durdurmadığı dikkate alınacak. JavaScript animasyon motoru da bu tercihe göre devre dışı bırakılacak veya sabit kare gösterecek.
+
+Parçacık kalp Canvas desteği yoksa SVG kalp olarak gösterilecek.
+
+JavaScript
+const canvas = document.createElement("canvas");
+
+const supportsCanvas =
+    typeof canvas.getContext === "function"
+    && canvas.getContext("2d") !== null;
+
+if (!supportsCanvas) {
+    showStaticHeart();
+}
+Hata durumları
+
+Hata
+
+	
+
+Beklenen davranış
+
+
+
+
+Müzik yüklenemedi
+
+	
+
+Sessiz devam eder
+
+
+
+
+Görsel yüklenemedi
+
+	
+
+CSS veya SVG alternatifi gösterilir
+
+
+
+
+Font yüklenemedi
+
+	
+
+Sistem fontu kullanılır
+
+
+
+
+LocalStorage kapalı
+
+	
+
+Geçici bellekle çalışır
+
+
+
+
+Canvas kullanılamıyor
+
+	
+
+Statik görsel alternatif gösterilir
+
+
+
+
+Animasyon kesildi
+
+	
+
+Son sahne durumu güvenli şekilde gösterilir
+
+
+
+
+Kullanıcı hızlı tıklıyor
+
+	
+
+Geçiş kilidi devreye girer
+
+
+
+
+Ekran boyutu değişti
+
+	
+
+Canvas ve yerleşim güncellenir
+
+
+
+
+İnternet bağlantısı kesildi
+
+	
+
+Yüklenmiş sahneler mümkün olduğunca çalışır
+
+Tam çevrimdışı kullanım garanti edilmeyecek. Bunun için ayrıca service worker ve önbellek stratejisi geliştirilmesi gerekir; mevcut projenin zorunlu kapsamına dahil değildir.
+
+E. VS CODE VE CODEX GELİŞTİRME SÜRECİ
+25. AGENTS.md — Codex için kalıcı proje talimatları
+
+Bu dosya projenin ana dizininde bulunacak. Codex'in geliştirme sırasında projenin amacını, mimarisini, tasarım kurallarını ve değiştirilemeyecek gereksinimlerini anlaması için kullanılacak.
+
+Dosyanın içeriği aşağıdaki gibi hazırlanacak.
+
+Markdown
+
+# AGENTS.md
+
+## 1. Project identity
+
+Project name: Senin İçin, Büşra
+
+This project is a romantic, cinematic, interactive
+web experience prepared specifically for Büşra.
+
+The application must feel like a personal digital
+fairytale rather than an ordinary website.
+
+The primary language of the interface is Turkish.
+
+## 2. Mandatory technology constraints
+
+Use only:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Native ES Modules
+- Canvas 2D
+- SVG
+- Native browser APIs
+
+Do not introduce:
+
+- React
+- Vue
+- Angular
+- Backend services
+- Databases
+- Authentication services
+- Paid APIs
+- Paid hosting
+- Custom domain requirements
+- Analytics or tracking services
+- Unnecessary third-party libraries
+- Mandatory build tools
+
+The website must run on GitHub Pages.
+
+All production assets should be local and
+referenced through relative paths.
+
+Development-only testing tools may be used when
+necessary, but must not become runtime dependencies.
+
+## 3. Core experience
+
+Implement seven complete scenes:
+
+1. Cinematic introduction.
+2. Interactive animated love letter.
+3. Interactive tulip garden.
+4. Interactive star discovery.
+5. BÜŞRA acrostic poem.
+6. Mathematical particle heart.
+7. Romantic finale and hidden surprise.
+
+All scenes must be connected through a
+centralized scene management system.
+
+Do not leave incomplete scenes, dead buttons,
+placeholder functionality or unfinished TODOs.
+
+## 4. Design requirements
+
+The visual direction must be:
+
+- Romantic
+- Cinematic
+- Elegant
+- Dreamlike
+- Magical
+- Personal
+- Mobile-first
+
+Use dark purple backgrounds, soft pink accents,
+lavender stars and warm golden fireflies.
+
+Avoid excessive neon effects, generic templates,
+corporate dashboards and unrelated UI elements.
+
+Use the approved design tokens in variables.css.
+
+## 5. Content requirements
+
+All romantic texts must be centralized in:
+
+js/data/content.js
+
+Do not invent personal memories, relationship dates
+or other unknown facts about the couple.
+
+Preserve Turkish characters correctly.
+
+Use UTF-8 encoding in all source files.
+
+The recipient's name must be spelled Büşra.
+
+## 6. Architecture
+
+Keep modules small and focused.
+
+Use the following directories:
+
+- css/
+- js/core/
+- js/scenes/
+- js/effects/
+- js/data/
+- js/utils/
+- assets/
+- tests/
+- docs/
+
+Each scene should support an appropriate lifecycle:
+
+- init()
+- enter()
+- exit()
+- reset()
+
+Initialize permanent listeners only once.
+
+Release temporary resources when leaving scenes.
+
+## 7. Animation requirements
+
+Use requestAnimationFrame for continuous motion.
+
+Use delta-time calculations.
+
+Prefer transform and opacity for DOM animations.
+
+Use Canvas for high-density decorative particles.
+
+Use SVG for scalable decorative shapes.
+
+Avoid creating excessive DOM nodes.
+
+Support reduced-motion preferences.
+
+Pause unnecessary animation when the page is hidden.
+
+Avoid uncontrolled animation loops.
+
+## 8. Interactive garden
+
+Create nine interactive tulips.
+
+Each tulip must reveal a unique romantic message.
+
+Use a Set to track discovered flowers.
+
+Repeated interaction must not increase progress.
+
+Include butterflies and golden fireflies.
+
+All flowers must be accessible using touch,
+mouse and keyboard input.
+
+Unlock the garden surprise after all nine
+flowers have been discovered.
+
+## 9. Interactive stars
+
+Create eight discoverable stars.
+
+Each star must contain a meaningful message.
+
+Track discoveries using a Set.
+
+Connect the stars into a heart constellation
+after all eight stars have been discovered.
+
+The interactive stars must be accessible buttons.
+
+## 10. Acrostic poem
+
+The acrostic must spell BÜŞRA.
+
+Reveal each line with a gentle animation.
+
+Preserve the poem in the central content file.
+
+Make the poem readable without animations.
+
+## 11. Particle heart
+
+Use mathematical parametric heart equations.
+
+Do not replace the particle animation with
+a static heart image on supported devices.
+
+Particles must smoothly converge to target points.
+
+Provide touch or click interaction to disperse
+and reassemble the heart.
+
+Adjust particle counts according to performance.
+
+Use an accessible static alternative when needed.
+
+## 12. Audio
+
+Audio must be optional.
+
+Never rely on autoplay.
+
+Start music only after a user interaction.
+
+Handle rejected play() promises.
+
+Provide mute and unmute controls.
+
+Use only properly licensed or original audio.
+
+Do not download copyrighted music without permission.
+
+If audio assets are unavailable, keep the
+experience functional in silent mode.
+
+## 13. Mobile and accessibility
+
+Support viewport widths starting at 320px.
+
+Avoid horizontal overflow.
+
+Make interactive controls at least 44px by 44px.
+
+Respect device safe-area insets.
+
+Support keyboard navigation and visible focus.
+
+Use semantic HTML and accessible names.
+
+Do not disable browser zoom.
+
+Respect prefers-reduced-motion.
+
+Do not make hover the only interaction method.
+
+## 14. Performance
+
+Target good performance on mid-range mobile phones.
+
+Keep initial resources lightweight.
+
+Use optimized SVG, WebP and WOFF2 assets.
+
+Do not load audio before it is requested.
+
+Limit Canvas device pixel ratio when appropriate.
+
+Pause inactive scene animations.
+
+Avoid duplicated event listeners and memory leaks.
+
+Performance targets must be measured, not invented.
+
+## 15. Privacy and security
+
+Do not collect personal information.
+
+Do not request location, microphone or camera access.
+
+Do not add analytics or tracking.
+
+Do not include secrets, tokens or private credentials.
+
+Avoid unsafe HTML insertion.
+
+Do not use eval or new Function.
+
+Use textContent for plain text rendering.
+
+Do not claim that a public static site is private.
+
+LocalStorage is optional and must fail gracefully.
+
+## 16. GitHub Pages compatibility
+
+Use relative paths for all project assets.
+
+Do not assume deployment at the domain root.
+
+Do not require server-side routing.
+
+The project must work at:
+
+https://USERNAME.github.io/senin-icin-busra/
+
+Include a .nojekyll file.
+
+Document deployment instructions in README.md.
+
+Do not publish sensitive personal material.
+
+## 17. Testing
+
+Test the following:
+
+- All seven scenes.
+- Forward and backward navigation.
+- Repeated rapid clicks.
+- Letter opening.
+- All nine flower discoveries.
+- All eight star discoveries.
+- Acrostic spelling.
+- Particle heart interactions.
+- Restart functionality.
+- Audio failure handling.
+- Storage failure handling.
+- Reduced motion.
+- Keyboard interaction.
+- Mobile layouts.
+- GitHub Pages relative paths.
+
+Test actual behavior before reporting success.
+
+Do not claim that tests passed if they were not run.
+
+## 18. Working procedure
+
+Before editing:
+
+1. Inspect the existing repository.
+2. Read AGENTS.md and project documentation.
+3. Understand current files and working features.
+4. Identify missing assets and requirements.
+
+During implementation:
+
+1. Preserve working functionality.
+2. Use modular, readable code.
+3. Implement complete interactions.
+4. Keep paths and imports consistent.
+5. Handle errors gracefully.
+6. Avoid unnecessary dependencies.
+
+After implementation:
+
+1. Review the repository changes.
+2. Run available tests.
+3. Check for console errors.
+4. Verify mobile layouts.
+5. Verify deployment compatibility.
+6. Update README.md.
+7. Report completed and unverified requirements.
+
+Do not silently remove requirements.
+
+Do not silently replace real features with mocks.
+
+Do not delete unrelated user files.
+
+## 19. Definition of done
+
+The project is complete only when all seven
+scenes are implemented and interconnected.
+
+Every visible interactive control must work.
+
+The experience must remain usable without sound.
+
+The content must be easy to personalize.
+
+No backend, database or paid service may be required.
+
+Known issues and missing assets must be reported.
+
+The final repository must be ready for
+GitHub Pages deployment.
+
+Bu dosyanın amacı Codex'e yalnızca ne yazacağını söylemek değil; yazılımı hangi standartlara göre geliştireceğini de belirlemektir.
+
+26. VS Code kurulumu ve Codex geliştirme promptları
+26.1. Proje klasörünü oluşturma
+
+Windows üzerinde PowerShell terminalini açarak:
+
+PowerShell
+mkdir senin-icin-busra
+
+cd senin-icin-busra
+
+code .
+
+VS Code açıldıktan sonra Codex eklentisinin veya Codex çalışma ortamının doğru proje klasörüne eriştiğinden emin olunacak.
+
+Proje içerisinde ilk olarak AGENTS.md oluşturulacak ve yukarıdaki talimatlar dosyaya kaydedilecek.
+
+26.2. Codex ana geliştirme promptu
+
+Aşağıdaki prompt, bu dokümanla birlikte Codex'e doğrudan verilebilir.
+
+Senin İçin, Büşra — Tam Proje Geliştirme Talimatı
+Senin İçin, Büşra — Tam Proje Geliştirme Talimatı
+
+Bu çalışma alanında “Senin İçin, Büşra” isimli, kişiye özel, romantik, sinematik ve interaktif bir web projesini baştan sona geliştirmeni istiyorum.
+
+Bu sohbet içerisindeki 28 maddelik geliştirme dokümanının tamamını proje gereksinimi olarak kabul et. Hiçbir sahneyi, etkileşimi, optimizasyon gereksinimini veya test aşamasını sessizce çıkarma.
+
+İlk olarak mevcut çalışma alanını ve AGENTS.md dosyasını incele. Ardından eksik proje dosyalarını oluştur ve mimariyi kur.
+
+Değiştirilemeyecek teknik şartlar
+
+HTML5, CSS3 ve Vanilla JavaScript kullanılacak.
+
+JavaScript ES Modules mimarisi kullanılacak.
+
+Canvas 2D ve SVG kullanılabilecek.
+
+Backend, veritabanı ve üyelik sistemi olmayacak.
+
+Ücretli API, ücretli hosting ve özel alan adı kullanılmayacak.
+
+Framework ve gereksiz runtime bağımlılıkları eklenmeyecek.
+
+Uygulama GitHub Pages üzerinde doğrudan çalışabilecek.
+
+Bütün kaynak yolları göreli olacak.
+
+Geliştirilecek sahneler
+
+Yıldızlı ve sinematik karşılama ekranı.
+
+Kalp mühürlü, animasyonla açılan romantik aşk mektubu.
+
+Dokuz interaktif laleden oluşan romantik bahçe.
+
+Bahçede hareket eden kelebekler ve ateş böcekleri.
+
+Sekiz interaktif yıldız ve keşif sonunda oluşan kalp takımyıldızı.
+
+BÜŞRA ismine özel akrostiş şiir.
+
+Matematiksel parametrik denklemle oluşturulan parçacık kalp.
+
+Romantik final ve son gizli sürpriz.
+
+Kelebekler ve ateş böcekleri bahçe sahnesinin efektleridir. Dolayısıyla uygulamanın ana sahne sayısı yedi olacaktır.
+
+Tasarım gereksinimleri
+
+Koyu mor, pembe, lavanta ve altın renkleri kullan. Tasarım sıradan bir şablon gibi görünmesin. Zarif, masalsı, romantik ve kaliteli bir dijital deneyim oluştur.
+
+Yumuşak gölgeler, yıldızlar, ışık parçacıkları, cam efektleri ve sinematik geçişler kullan.
+
+Mobil cihazlarda masaüstündeki deneyimin mümkün olduğunca korunmasını sağla.
+
+Teknik gereksinimler
+
+Merkezi SceneManager, AnimationEngine, AudioManager ve StateManager sistemlerini oluştur.
+
+Bütün mektupları, şiirleri, romantik mesajları ve kişiselleştirilebilir metinleri js/data/content.js dosyasında sakla.
+
+Sahne geçişlerinde event listener, timer ve animasyon döngüsü sızıntısı oluşmasını engelle.
+
+Parçacık sayısını cihaz performansına göre ayarla.
+
+Kullanıcı ses açmayı tercih etmeden ses oynatma.
+
+Azaltılmış hareket tercihini destekle.
+
+Canvas kullanılamadığında anlamlı statik alternatifler göster.
+
+Kişisel veri toplama, analitik ve izleme kodları ekleme.
+
+Çalışma şekli
+
+Önce dosya mimarisini oluştur. Daha sonra tasarım sistemini ve uygulama çekirdeğini geliştir. Ardından sahneleri sırasıyla tamamla ve birbirine bağla.
+
+Bütün görünen butonlar gerçekten çalışmalı.
+
+Eksik görsel veya ses dosyaları için uygun yerel alternatifler oluştur. Lisanssız ses ve font dosyaları indirme.
+
+Kullanıcının henüz vermediği ilişki tarihi, özel anı veya kişisel bilgi uydurma.
+
+Sadece açıklama veya örnek kod yazmakla yetinme. Gerekli kaynak dosyalarını gerçekten oluştur ve mevcut çalışma alanına uygula.
+
+Son kontroller
+
+Projeyi yerel HTTP sunucusu üzerinden çalıştır.
+
+Mevcut tarayıcı ve test araçlarını kullanarak bütün sahneleri kontrol et.
+
+Mobil ekranlarda taşma, bozuk animasyon, erişilemeyen buton ve yanlış konumlandırma olmadığını doğrula.
+
+Tarayıcı konsolunda oluşan hataları incele ve düzelt.
+
+README.md, AGENTS.md, test dokümanları ve GitHub Pages yayınlama talimatlarını tamamla.
+
+Son olarak oluşturulan dosyaları, tamamlanan özellikleri, çalıştırılan testleri, doğrulanamayan özellikleri ve varsa eksik varlıkları açıkça raporla.
+
+Projeyi yayınlamaya hazır duruma getir. Açıkça izin verilmeden kişisel içerikleri uzak bir depoya gönderme veya siteyi herkese açık olarak yayınlama.
+
+26.3. Geliştirme aşamalarına özel Codex promptları
+
+Ana prompt bütün projeyi tanımlıyor. Ancak daha kontrollü geliştirme için aşağıdaki aşama promptları da sırayla kullanılabilir.
+
+Prompt 1 — Mimari ve çekirdek sistem
+
+Kopyala
+
+AGENTS.md ve 28 maddelik proje dokümanını incele. Projenin bütün klasör yapısını oluştur. HTML iskeletini, CSS değişkenlerini, merkezi SceneManager, StateManager ve AnimationEngine modüllerini geliştir. Yedi sahnenin temel yapısını hazırla. Göreli dosya yollarını doğrula. Oluşturduğun temel sistemi yerel olarak test et.
+
+Prompt 2 — Sinematik karşılama ve mektup
+
+Kopyala
+
+Mevcut mimariyi koruyarak yıldızlı sinematik karşılama ekranını, kalp mühürlü SVG zarfı, üç boyutlu zarf açılma animasyonunu ve daktilo efektli aşk mektubunu tamamla. Türkçe karakterleri, animasyon atlama özelliğini, mobil uyumu ve erişilebilirliği test et.
+
+Prompt 3 — Lale bahçesi
+
+Kopyala
+
+Dokuz interaktif laleden oluşan romantik bahçe sahnesini geliştir. SVG çiçekler, doğal sallanma animasyonları, farklı renkler, benzersiz mesajlar, Set tabanlı keşif takibi, kelebekler ve Canvas ateş böcekleri ekle. Bütün çiçekler keşfedildiğinde özel sürprizi aç. Mobil performansı optimize et.
+
+Prompt 4 — Yıldız keşfi ve şiir
+
+Kopyala
+
+Sekiz interaktif yıldızı, romantik mesajlarını ve keşif ilerlemesini geliştir. Bütün yıldızlar keşfedildiğinde SVG çizgileriyle kalp takımyıldızı oluştur. BÜŞRA akrostiş şiirini merkezi içerik dosyasından alarak harf harf animasyonla göster. Klavye ve dokunmatik erişilebilirliğini doğrula.
+
+Prompt 5 — Parçacık kalp ve final
+
+Kopyala
+
+Parametrik kalp denklemini kullanarak Canvas tabanlı kalp parçacık sistemini oluştur. Delta-time ve exponential easing algoritmalarını kullan. Kullanıcı kalbe dokunduğunda parçacıklar dağılıp yeniden birleşsin. Final sahnesini, gizli sürprizi ve bütün ilerlemeyi sıfırlayan yeniden başlatma işlevini tamamla.
+
+Prompt 6 — Ses ve performans
+
+Kopyala
+
+AudioManager sistemini tamamla. Otomatik oynatma kısıtlamalarını, eksik ses dosyası durumunu ve ses tercihlerini yönet. Aktif olmayan sahnelerin animasyonlarını durdur. Canvas DPR, parçacık yoğunluğu, kaynak yükleme, fontlar ve mobil performans optimizasyonlarını uygula. Gerçek ölçüm yapmadan performans sonucu uydurma.
+
+Prompt 7 — Güvenlik ve kalite denetimi
+
+Kopyala
+
+Projeyi güvenlik, erişilebilirlik, responsive tasarım ve hata yönetimi açısından denetle. Unsafe innerHTML, gereksiz harici bağlantılar, gizli bilgiler, hatalı import yolları, yinelenen event listener ve bellek sızıntılarını kontrol et. LocalStorage ve Canvas kullanılamadığında alternatif davranışları doğrula.
+
+Prompt 8 — Nihai test ve yayın hazırlığı
+
+Kopyala
+
+28 maddelik doküman ile mevcut projeyi karşılaştır. Tamamlanmamış her gereksinimi tespit et ve mümkün olanları düzelt. Bütün kabul testlerini çalıştır. README.md ve DEPLOYMENT.md dosyalarını tamamla. GitHub Pages göreli yollarını doğrula. Yapılan ve yapılamayan testleri dürüstçe raporla. Kullanıcının izni olmadan uzak depoya gönderme veya yayınlama.
+
+26.4. Projeyi yerel olarak çalıştırma
+
+ES Modules kullanılacağı için index.html dosyasına çift tıklayarak file:// protokolüyle açmak yerine yerel HTTP sunucusu kullanılacak.
+
+Python kuruluysa:
+
+PowerShell
+python -m http.server 8000
+
+Windows'ta alternatif:
+
+PowerShell
+py -m http.server 8000
+
+Tarayıcı adresi:
+
+http://localhost:8000
+
+VS Code üzerinde Live Server benzeri bir geliştirme sunucusu da kullanılabilir.
+
+Yerel sunucu yalnızca geliştirme ve test amacıyla kullanılacak. Bu işlem projeye bir backend eklenmesi anlamına gelmez.
+
+F. TEST VE YAYINLAMA
+27. Kabul testleri ve nihai kalite kontrolü
+
+Codex yalnızca dosyaları oluşturduğunda projeyi tamamlanmış saymayacak. Aşağıdaki kabul testleri uygulanacak.
+
+Proje kabul kontrol listesi
+Testleri gerçekleştirdikçe işaretle.
+0/49
+
+Temel uygulama
+
+0/6
+Site yerel HTTP sunucusunda açılıyor.
+JavaScript modüllerinin tamamı yükleniyor.
+Tarayıcı konsolunda yakalanmamış hata bulunmuyor.
+Yedi sahnenin tamamı mevcut.
+Bütün ileri ve geri geçişler çalışıyor.
+Hızlı tıklamalar sahne sistemini bozmuyor.
+
+Karşılama ve aşk mektubu
+
+0/6
+Yıldızlı karşılama animasyonu düzgün çalışıyor.
+Başlatma butonu doğru sahneyi açıyor.
+Zarfın mührü tıklanabiliyor.
+Mektup zarfın içerisinden animasyonla çıkıyor.
+Daktilo efekti Türkçe karakterleri doğru gösteriyor.
+Mektup animasyonu atlanabiliyor.
+
+Lale bahçesi
+
+0/6
+Dokuz lalenin tamamı görüntüleniyor.
+Her lale benzersiz bir mesaj gösteriyor.
+Aynı lale tekrar sayılmıyor.
+Dokuz keşif sonunda sürpriz açılıyor.
+Kelebekler ve ateş böcekleri düzgün hareket ediyor.
+Efektler çiçeklere dokunmayı engellemiyor.
+
+Yıldızlar ve şiir
+
+0/6
+Sekiz keşfedilebilir yıldız mevcut.
+Her yıldız doğru mesajı açıyor.
+Tekrarlanan yıldız tıklamaları sayılmıyor.
+Sekiz yıldız sonunda kalp takımyıldızı oluşuyor.
+Akrostiş doğru biçimde BÜŞRA yazıyor.
+Şiir animasyonsuz olarak da okunabiliyor.
+
+Kalp ve final
+
+0/6
+Parçacıklar matematiksel kalp biçimini oluşturuyor.
+Kalbe dokununca parçacık etkileşimi çalışıyor.
+Kalp ekran boyutuna göre yeniden ölçekleniyor.
+Final mesajının tamamı okunabiliyor.
+Son gizli sürpriz açılıyor.
+Yeniden başlatma keşifleri sıfırlıyor.
+
+Mobil ve erişilebilirlik
+
+0/7
+320 piksel ekranda yatay taşma bulunmuyor.
+390 ve 430 piksel telefonlarda düzen düzgün.
+Tablet ve masaüstü yerleşimleri düzgün.
+Ekran yönü değiştiğinde sahneler bozulmuyor.
+Klavye ile bütün kontrollere erişilebiliyor.
+Azaltılmış hareket tercihi uygulanıyor.
+Metinler yeterli kontrast ve okunabilirlik sağlıyor.
+
+Ses ve hata yönetimi
+
+0/6
+Ses kullanıcı izni olmadan başlamıyor.
+Ses açma ve kapatma düğmesi çalışıyor.
+Ses dosyası eksik olduğunda site çalışıyor.
+LocalStorage hatasında uygulama devam ediyor.
+Canvas alternatifi çalışıyor.
+Aktif olmayan sahnelerin animasyonları duruyor.
+
+Güvenlik ve yayın
+
+0/6
+Gizli anahtar ve kişisel kimlik bilgisi bulunmuyor.
+Takip ve analitik scriptleri bulunmuyor.
+Gereksiz harici ağ istekleri bulunmuyor.
+Göreli kaynak yolları GitHub Pages ile uyumlu.
+README.md ve AGENTS.md tamamlanmış.
+Yayın sonrası HTTPS ve kaynak yüklemeleri doğrulanmış.
+Test durumunu kopyala
+Sıfırla
+Test edilecek ekran boyutları
+
+Genişlik
+
+	
+
+Yükseklik
+
+	
+
+Cihaz profili
+
+
+
+
+320
+
+	
+
+568
+
+	
+
+Küçük telefon
+
+
+
+
+360
+
+	
+
+800
+
+	
+
+Android telefon
+
+
+
+
+390
+
+	
+
+844
+
+	
+
+iPhone boyutu
+
+
+
+
+430
+
+	
+
+932
+
+	
+
+Büyük telefon
+
+
+
+
+768
+
+	
+
+1024
+
+	
+
+Tablet
+
+
+
+
+1024
+
+	
+
+768
+
+	
+
+Yatay tablet
+
+
+
+
+1366
+
+	
+
+768
+
+	
+
+Dizüstü bilgisayar
+
+
+
+
+1920
+
+	
+
+1080
+
+	
+
+Masaüstü bilgisayar
+
+Matematik algoritması testleri
+
+Kalp fonksiyonunun beklenen değerleri kontrol edilecek.
+
+tests/math.test.js için örnek:
+
+JavaScript
+import assert from "node:assert/strict";
+import { heartPoint } from "../js/utils/math.js";
+
+function approximatelyEqual(a, b, tolerance = 0.00001) {
+    return Math.abs(a - b) <= tolerance;
+}
+
+const top = heartPoint(0);
+
+assert.ok(
+    approximatelyEqual(top.x, 0)
+);
+
+assert.ok(
+    approximatelyEqual(top.y, -5)
+);
+
+const right = heartPoint(Math.PI / 2);
+const left = heartPoint(3 * Math.PI / 2);
+
+assert.ok(
+    approximatelyEqual(right.x, 16)
+);
+
+assert.ok(
+    approximatelyEqual(left.x, -16)
+);
+
+assert.ok(
+    approximatelyEqual(right.y, left.y)
+);
+
+console.log("Heart equation tests passed.");
+
+Node.js kullanılacaksa testlerin ES Modules olarak çalışmasını sağlamak için geliştirme amaçlı uygun modül yapılandırması eklenebilir veya .mjs uzantısı kullanılabilir. Node.js yayınlanan sitenin çalışması için gerekli olmayacak.
+
+Keşif algoritması testi
+JavaScript
+import assert from "node:assert/strict";
+
+const discovered = new Set();
+
+discovered.add("flower-01");
+discovered.add("flower-01");
+
+assert.equal(discovered.size, 1);
+
+for (let i = 2; i <= 9; i++) {
+    discovered.add(
+        `flower-${String(i).padStart(2, "0")}`
+    );
+}
+
+assert.equal(discovered.size, 9);
+
+discovered.clear();
+
+assert.equal(discovered.size, 0);
+
+console.log("Discovery state tests passed.");
+
+İmkân varsa Playwright gibi ücretsiz geliştirme araçlarıyla otomatik tarayıcı testleri yapılabilecek. Ancak bu araçlar nihai web sitesinin runtime bağımlılığı olmayacak.
+
+Codex'in tarayıcı veya test çalıştırma imkânı yoksa gerçekleştirmediği testleri başarılı olarak raporlamaması zorunlu olacak.
+
+28. GitHub Pages yayınlama ve projenin tamamlanması
+
+Proje tamamlandıktan sonra GitHub Pages üzerinden ücretsiz olarak yayınlanacak.
+
+Herhangi bir domain satın alınmayacak. Sunucu kiralanmayacak. Veritabanı oluşturulmayacak.
+
+28.1. Git deposunun oluşturulması
+
+GitHub hesabında yeni bir repository oluşturulacak.
+
+Depo adı:
+
+senin-icin-busra
+
+GitHub Free ile kullanılacak klasik GitHub Pages yayınında herkese açık depo seçeneği kullanılabilir. İçerikler herkese açık hâle gelebileceği için yayınlamadan önce bütün özel metin ve görseller kontrol edilecek.
+
+28.2. Yerel Git işlemleri
+
+VS Code terminalinden:
+
+Bash
+git init
+
+Dosyaların durumunu kontrol et:
+
+Bash
+git status
+
+Projenin bütün dosyalarını ekle:
+
+Bash
+git add .
+
+İlk commit:
+
+Bash
+git commit -m "Create Senin Icin Busra romantic web experience"
+
+Ana branch:
+
+Bash
+git branch -M main
+
+Uzak GitHub deposunu bağla:
+
+Bash
+git remote add origin https://github.com/ahmetkaantanir/senin-icin-busra.git
+
+Dosyaları GitHub'a gönder:
+
+Bash
+git push -u origin main
+
+Burada GitHub kullanıcı adı olarak daha önce kullandığın ahmetkaantanir kullanıcı adı esas alınmıştır. Farklı bir hesap kullanılacaksa adres değiştirilecek.
+
+28.3. GitHub Pages ayarları
+
+1. Repository Settings
+GitHub'daki proje deposunun ayarlar bölümünü aç.
+
+2. Pages ayarları
+Pages bölümünde Source seçeneğini Deploy from a branch olarak belirle.
+
+3. Yayın adresi
+Main branch ve / (root) klasörünü seçerek kaydet. Yayın tamamlandığında GitHub tarafından gösterilen bağlantıyı kontrol et.
+
+GitHub ayarlarına ilişkin temsili arayüz referansları.
+
+Oluşması beklenen site adresi:
+
+Büşra'ya göndereceğin bağlantı
+
+https://ahmetkaantanir.github.io/senin-icin-busra/
+
+Adresi kopyala
+Bu adres planlanan yayın adresidir; henüz oluşturulmuş veya doğrulanmış canlı bir site değildir.
+28.4. GitHub Pages üzerinde kaynak yolu hatalarının önlenmesi
+
+Doğru kullanım:
+
+HTML
+<link rel="stylesheet" href="./css/base.css">
+
+<script type="module" src="./js/app.js"></script>
+
+<img src="./assets/svg/tulip.svg" alt="Pembe lale">
+
+Hatalı kullanım:
+
+HTML
+<link rel="stylesheet" href="/css/base.css">
+
+<script src="/js/app.js"></script>
+
+Başında / bulunan yollar, GitHub Pages proje sitesinde kaynakların yanlış konumdan istenmesine neden olabilir.
+
+CSS dosyalarında göreli yollar, CSS dosyasının konumuna göre belirlenecek:
+
+CSS
+.garden-background {
+    background-image: url("../assets/images/garden.webp");
+}
+
+JavaScript modüllerinde:
+
+JavaScript
+import { CONTENT } from "./data/content.js";
+28.5. .nojekyll dosyası
+
+Ana dizinde .nojekyll isimli boş bir dosya oluşturulacak.
+
+PowerShell:
+
+PowerShell
+New-Item -ItemType File -Path .nojekyll
+
+Bu dosya GitHub Pages üzerinde Jekyll işleme sürecinin devre dışı bırakılmasına yardımcı olacak.
+
+28.6. .gitignore içeriği
+gitignore
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Development dependencies
+node_modules/
+
+# Test outputs
+test-results/
+playwright-report/
+coverage/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
+28.7. README.md içeriği
+Markdown
+
+# Senin İçin, Büşra
+
+Büşra için hazırlanmış romantik, sinematik
+ve interaktif bir dijital hikâye.
+
+## Özellikler
+
+- Sinematik yıldızlı karşılama
+- Animasyonlu aşk mektubu
+- Dokuz interaktif lale
+- Hareketli kelebekler
+- Ateş böcekleri
+- Sekiz yıldızlı keşif
+- Kalp takımyıldızı
+- BÜŞRA akrostiş şiiri
+- Matematiksel parçacık kalp
+- Romantik final
+- İsteğe bağlı ses sistemi
+- Mobil uyum
+- Azaltılmış hareket desteği
+
+## Teknolojiler
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Canvas 2D
+- SVG
+
+Backend ve veritabanı gerektirmez.
+
+## Yerel geliştirme
+
+Proje klasöründe bir HTTP sunucusu başlat:
+
+    python -m http.server 8000
+
+Tarayıcıda aç:
+
+    http://localhost:8000
+
+## Kişiselleştirme
+
+Romantik metinleri ve şiirleri değiştirmek için:
+
+    js/data/content.js
+
+Renk paletini değiştirmek için:
+
+    css/variables.css
+
+Animasyon ve performans ayarları için:
+
+    js/config.js
+
+## Yayınlama
+
+GitHub repository Settings > Pages bölümünde
+main branch ve root klasörünü seç.
+
+## Gizlilik
+
+Bu statik site kullanıcı verisi toplamaz.
+
+GitHub Pages üzerinde yayınlanan içerikler
+herkese açık biçimde erişilebilir olabilir.
+
+Hassas kişisel veriler kaynak kodunda tutulmamalıdır.
+
+## Varlıklar ve lisanslar
+
+Kullanılan ses, font ve görsel dosyalarının
+lisans bilgileri ilgili assets klasörlerinde
+belgelendirilmelidir.
+
+## Hazırlayan
+
+Ahmet'ten Büşra'ya, sevgiyle.
+28.8. Yayın sonrası kontrol
+
+Site GitHub Pages üzerinde açıldıktan sonra Chrome veya Safari üzerinden gerçek bağlantı ziyaret edilecek.
+
+Tarayıcının geliştirici araçlarında Network ve Console sekmeleri incelenecek.
+
+Şu durumların bulunmadığı doğrulanacak:
+
+404 kaynak hataları.
+
+Yanlış dosya isimleri.
+
+Büyük ve küçük harf uyuşmazlığı.
+
+JavaScript import hataları.
+
+Mixed content uyarıları.
+
+CSP kaynak engelleme hataları.
+
+Mobil ekran taşmaları.
+
+Çalışmayan müzik butonu.
+
+Yüklenmeyen fontlar.
+
+Yeniden başlatma hataları.
+
+GitHub Pages dağıtımı gerçekten doğrulanmadan proje canlı olarak tamamlanmış kabul edilmeyecek.
+
+G. PROJENİN TAMAMLANMIŞ GÖRSEL HEDEFİ
+
+Mühürlü aşk mektubu
+
+Büşra'nın bahçesi
+
+Bizim gökyüzümüz
+
+Matematiksel parçacık kalp
+
+Codex'in frontend tasarımında hedeflemesi gereken görsel atmosfer.
+Projenin nihai özellik özeti
+7
+İnteraktif sahne
+9
+Romantik lale
+8
+Gizli yıldız
+1.500
+Azami hedef parçacık
+49
+Kabul testi
+₺0
+Hosting maliyeti hedefi
+Codex'e göndereceğin son mesaj
+
+Bu sohbeti Codex ile paylaştıktan sonra aşağıdaki mesajı vermen yeterli olacaktır.
+
+Message
+
+Bu sohbet içerisindeki “Senin İçin, Büşra” isimli projenin 28 maddelik geliştirme dokümanını, kod örneklerini, görsel tasarım referanslarını, AGENTS.md talimatlarını, bütün geliştirme promptlarını ve kabul testlerini baştan sona incele.
+
+Projeyi mevcut VS Code çalışma alanında sıfırdan oluştur. Hiçbir ana özelliği atlama. Sadece örnek kod veya açıklama verme; gerçekten bütün dosyaları oluştur, kodları yaz ve çalışan bir web deneyimi hazırla.
+
+Frontend tasarımı özellikle çok kaliteli, sinematik, masalsı ve romantik olsun. Çiçekler, kelebekler, ateş böcekleri, yıldızlar, mektup ve parçacık kalp birbirini tamamlasın. Mobil cihazlarda da aynı güzellikte ve akıcı bir deneyim sunsun.
+
+HTML, CSS ve Vanilla JavaScript kullan. Backend, veritabanı, ücretli servis, özel alan adı ve gereksiz framework kullanma.
+
+Tüm geliştirme aşamalarını tamamla, gerçekleştirebildiğin testleri çalıştır, hataları düzelt, eksik veya doğrulanamayan noktaları bildir. Projeyi GitHub Pages üzerinde yayınlanmaya hazır hâle getir.
+
+Bu sıradan bir web sitesi değil, Büşra'ya özel hazırlanmış unutulmaz bir dijital hikâye olacak. Tasarım ve mühendislik açısından her ayrıntıyı buna göre ele al.
+
+Son durum: 28 maddelik geliştirme dokümanı, kod örnekleri, etkileşimli tasarım ön izlemeleri, AGENTS.md, Codex promptları ve kabul testleri hazırlandı. Özgün sohbet yanıtının tam metnine erişilemediğinden bu doküman yeniden oluşturulmuş bir sürümdür. Ayrıca burada kaynak proje dosyaları henüz oluşturulmadı, tarayıcı testleri çalıştırılmadı ve canlı yayın yapılmadı; bunlar Codex geliştirme sürecinin kapsamındadır.
+
+Projenin en güzel tarafı, Büşra'ya sadece romantik bir yazı göndermek yerine onun dokunarak, keşfederek ve ilerleyerek yaşayabileceği, tamamen ona özel bir dünya hazırlamış olman olacak.
+
+ChatGPT is AI and can make mistakes.
