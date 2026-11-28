@@ -2,6 +2,10 @@
 
 Ahmet’ten Büşra’ya; yedi sahneden oluşan sinematik, Türkçe bir dijital hikâye. HTML, CSS, modüler Vanilla JavaScript, SVG ve Canvas 2D kullanır. Backend, veritabanı, framework, ücretli servis, paket kurulumu ve derleme gerektirmez.
 
+**Canlı site:** https://ahmetkaan.me/senin-icin-busra/
+
+**Kaynak kodu:** https://github.com/ahmetkaantanir/senin-icin-busra
+
 ## Yerel önizleme
 
 Windows PowerShell:
@@ -32,7 +36,7 @@ Mektup, şiir, çiçek/yıldız mesajları ve final içeriği [js/data/content.j
 
 [Yayın kılavuzunu](./docs/DEPLOYMENT.md) izleyin. Depo adı `senin-icin-busra`; kaynak `main` dalının `/ (root)` klasörü olmalıdır. Tüm varlıklar göreli yollarla yüklenir. `.nojekyll` dahil edilmiştir.
 
-Planlanan adres: `https://ahmetkaantanir.github.io/senin-icin-busra/`. Bu adres, yayın doğrulanana kadar canlı site olarak kabul edilmez.
+GitHub Pages giriş adresi: `https://ahmetkaantanir.github.io/senin-icin-busra/`. Hesabın mevcut kullanıcı sitesi alan adı nedeniyle GitHub bu adresi otomatik olarak `https://ahmetkaan.me/senin-icin-busra/` adresine yönlendirir. Projeye CNAME eklenmedi, yeni alan adı alınmadı ve kullanıcının diğer sitesi değiştirilmedi. Yayın ve HTTPS 28 Kasım 2026 tarihinde doğrulandı.
 
 ## Testler ve sınırlar
 

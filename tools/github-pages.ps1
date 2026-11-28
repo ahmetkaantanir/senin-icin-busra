@@ -1,4 +1,4 @@
-param([ValidateSet('Inspect','Create','Enable','Status')][string]$Action = 'Inspect')
+param([ValidateSet('Inspect','Create','Enable','Secure','Status')][string]$Action = 'Inspect')
 $ErrorActionPreference = 'Stop'
 $owner = 'ahmetkaantanir'
 $repo = 'senin-icin-busra'
@@ -39,6 +39,9 @@ try {
     catch { if ([int]$_.Exception.Response.StatusCode -ne 404) { throw } }
     if (!$pages) { $pages = Api 'POST' "/repos/$owner/$repo/pages" @{source=@{branch='main';path='/'};build_type='legacy'} }
     @{url=$pages.html_url;status=$pages.status;source=$pages.source;httpsEnforced=$pages.https_enforced} | ConvertTo-Json -Depth 4 -Compress; return
+  }
+  if ($Action -eq 'Secure') {
+    $null = Api 'PUT' "/repos/$owner/$repo/pages" @{https_enforced=$true}
   }
   $pages = Api 'GET' "/repos/$owner/$repo/pages"
   $build = Api 'GET' "/repos/$owner/$repo/pages/builds/latest"

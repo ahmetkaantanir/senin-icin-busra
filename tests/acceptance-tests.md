@@ -74,4 +74,4 @@
 - [x] 46. Gereksiz harici ağ istekleri bulunmuyor.
 - [x] 47. Göreli kaynak yolları GitHub Pages ile uyumlu.
 - [x] 48. README.md ve AGENTS.md tamamlanmış.
-- [ ] 49. Yayın sonrası HTTPS ve kaynak yüklemeleri doğrulanmış.
+- [x] 49. Yayın sonrası HTTPS ve kaynak yüklemeleri doğrulanmış.

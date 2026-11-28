@@ -1,5 +1,19 @@
 # GitHub Pages yayını
 
+## Doğrulanmış yayın
+
+28 Kasım 2026: Depo oluşturuldu, kaynaklar `main` dalına gönderildi, Pages kaynağı `main` + `/` olarak açıldı. Dağıtım API durumu `built`, HTTPS zorlaması `true`.
+
+Canlı adres: https://ahmetkaan.me/senin-icin-busra/
+
+GitHub giriş adresi: https://ahmetkaantanir.github.io/senin-icin-busra/
+
+Hesabın mevcut kullanıcı sitesi özel alan adı ikinci adresi otomatik olarak birinciye yönlendiriyor. Bu davranış [GitHub’ın alan adı mirası kuralıdır](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages). Projenin kendisi özel alan adı gerektirmez ve CNAME içermez. Diğer depodaki alan adı ayarı değiştirilmedi.
+
+Canlı tarayıcı testinde 47/47 iddia geçti; yakalanmamış JS hatası, Console hatası, 400+ kaynak yanıtı veya harici varlık isteği bulunmadı. Bütün sahnelerde görünen düğmeler Tab sırasıyla erişildi.
+
+`tools/github-pages.ps1` betiği Git Credential Manager’daki mevcut `ahmetkaantanir` oturumunu yalnızca işlem belleğinde kullanır; parolayı diske veya çıktıya yazmaz. `Inspect`, `Create`, `Enable`, `Secure`, `Status` eylemleri desteklenir. Tekrar yayınlamak için kaynak değişikliklerini commit edip `git push` çalıştırmak yeterlidir.
+
 ## Kaynak
 
 Bu klasör depo köküdür. `index.html`, `css/`, `js/`, `assets/` ve `.nojekyll` doğrudan yayınlanır. Derleme veya Node.js gerekmez.
@@ -32,7 +46,7 @@ Remote zaten varsa `git remote -v` ile adresi kontrol edin. Git Credential Manag
 
 Beklenen URL: `https://ahmetkaantanir.github.io/senin-icin-busra/`.
 
-GitHub ayarlarını değiştirme yetkisi ve oturum olmadan bu adım otomatik tamamlanamaz. Projeyi yerelde görmek yayın yapıldığı anlamına gelmez.
+İlk kurulum oturum ve depo yönetim yetkisi gerektirir. Bu projede kurulum mevcut Git Credential Manager oturumuyla tamamlanmıştır.
 
 ## Yayın sonrası doğrulama
 
